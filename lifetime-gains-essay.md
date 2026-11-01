@@ -1,7 +1,7 @@
 ---
 layout: plain
 title: "America's Most Expensive Technical Debt"
-description: "A software entrepreneur's case for radically simple capital gains tax reform. Five rules that eliminate 10-15% of the tax code, close buy-borrow-die, and cut taxes for 95%+ of Americans."
+description: "A software entrepreneur's case for radically simple capital gains tax reform. Four rules that eliminate 10-15% of the tax code, close buy-borrow-die, and cut taxes for 95%+ of Americans."
 image: /assets/lifetime-gains-framework.png
 twitter:
   card: summary_large_image
@@ -23,13 +23,13 @@ The current state of capital gains taxation falls well short of adhering to thes
 
 So let’s refactor it!
 
-Five rules can replace a century of accretion. These rules cut capital gains taxes for 95%+ of Americans, close buy-borrow-die, carried interest loopholes, eliminate roughly 10-15% of the Internal Revenue Code (including the AMT, the NIIT, and the estate tax), and generate more than a hundred billion per year in net new revenue.
+Four rules can replace a century of accretion. These rules cut capital gains taxes for 95%+ of Americans, close buy-borrow-die, carried interest loopholes, eliminate roughly 10-15% of the Internal Revenue Code (including the AMT, the NIIT, and the estate tax), and generate more than a hundred billion per year in net new revenue.
 
 Here we go:
 
 ---
 
-## The Capital Gains Refactor: Five Rules
+## The Capital Gains Refactor: Four Rules
 
 > Note: the specific numbers below are "stakes in the ground." They're open for debate and much less important than the general framework.
 
@@ -41,20 +41,18 @@ Here we go:
 
 - **Sale.** Unchanged from current law.
 - **Gifts.** Gains are realized at the time of transfer. The recipient gets basis at gift-date market value. (The annual $19K gift exclusion is retained.)
-- **Death.** Unrealized gains are realized on the decedent’s final return. This single change ends stepped-up basis, the provision that currently lets heirs inherit appreciated assets and avoid ever paying taxes on lifetime gains.
+- **Death.** Unrealized gains are realized on the decedent’s final return. This single change ends stepped-up basis, the provision that currently lets heirs inherit appreciated assets and avoid ever paying taxes on lifetime gains. (One exception: assets left to a surviving spouse roll over, and the tax waits for the second death. More on that [below](#the-estate-tax-question).)
 
 In addition, leveraging an appreciated asset as collateral also triggers realization. The owner is choosing to defer liquidation while still enjoying the benefit of appreciation. Basis steps up to prevent double taxation on eventual sale. Mechanics informed by [research from the Yale Budget Lab](https://budgetlab.yale.edu/research/buy-borrow-die-options-reforming-tax-treatment-borrowing-against-appreciated-assets). If the collateral has no unrealized gain (a purchase mortgage on a newly-bought home, for example), the deemed realization is $0.
 
-**Rule 4: Basis is indexed to inflation.** Your cost basis is adjusted by CPI, so you're taxed on real economic gains, not phantom ones. A house bought for $200,000 in 1995 has a CPI-adjusted basis of roughly $400,000 in 2026. Indexing applies symmetrically to gains and losses.
-
-**Rule 5: Roth reform.** Simplify Roth accounts and close the [Peter Thiel loophole](https://www.propublica.org/article/lord-of-the-roths-how-tech-mogul-peter-thiel-turned-a-retirement-account-for-the-middle-class-into-a-5-billion-dollar-tax-free-piggy-bank).
+**Rule 4: Roth reform.** Simplify Roth accounts and close the [Peter Thiel loophole](https://www.propublica.org/article/lord-of-the-roths-how-tech-mogul-peter-thiel-turned-a-retirement-account-for-the-middle-class-into-a-5-billion-dollar-tax-free-piggy-bank).
 
 1. (Quid) Remove the income cap for direct Roth contributions (currently higher earners cannot contribute to a Roth) and raise the annual contribution limit to $15,000 (from $7K/$8K)
 2. (Pro Quo) Cap the total Roth balance at $5 million per person (growth above this continues tax-free, but new contributions freeze) and close the "backdoor Roth" conversion entirely.
 
-(Rule 5 is the least consequential in terms of impact, but we need to include it; otherwise we leave a loophole for perpetual tax-free growth)
+(Rule 4 is the least consequential in terms of impact, but we need to include it; otherwise we leave a loophole for perpetual tax-free growth)
 
-That's it. Five rules. From these, an extraordinary amount of existing tax infrastructure becomes unnecessary.
+That's it. Four rules. From these, an extraordinary amount of existing tax infrastructure becomes unnecessary.
 
 *The full mechanics — including the lifetime counter algorithm, transition rules, trust treatment, and complete list of provisions eliminated — are in the [technical specification](./technical_spec.html). When mechanics change, the spec governs.*
 
@@ -66,7 +64,7 @@ That's it. Five rules. From these, an extraordinary amount of existing tax infra
 
 Most software engineers will tell you: deleting code *and* improving the product is the most satisfying kind of work. But simplification isn't just aesthetically pleasing. It matters because it makes a product more secure and testable. In the case of the tax code, every eliminated provision is an eliminated edge case, an eliminated loophole, and an eliminated compliance cost.
 
-The five rules outlined above make entire categories of tax law redundant and allow for the elimination of roughly 10-15% of the Internal Revenue Code by volume, along with the thousands of pages of Treasury regulations, IRS guidance, and Tax Court precedent that interpret them.
+The four rules outlined above make entire categories of tax law redundant and allow for the elimination of roughly 10-15% of the Internal Revenue Code by volume, along with the thousands of pages of Treasury regulations, IRS guidance, and Tax Court precedent that interpret them.
 
 **The Alternative Minimum Tax.** Created in 1969 because [155 wealthy Americans paid zero income tax that year](https://taxfoundation.org/taxedu/glossary/alternative-minimum-tax-amt/). When there are no exclusions to exploit, the AMT's purpose evaporates. It's been functionally gutted for high earners anyway since the 2017 tax cuts, but it still ensnares upper-middle-class families in high-tax states. No more "shadow" tax code.
 
@@ -74,7 +72,7 @@ The five rules outlined above make entire categories of tax law redundant and al
 
 **The estate tax.** A tax that looks progressive on paper and fails in practice. The statutory rate is 40%. The effective rate on well-planned estates is typically 10-15% because an entire industry exists to help wealthy families avoid it. Under this framework, death is a realization event and all unrealized gains are taxed on the decedent's final return. The replacement mechanism collects more revenue from large estates with fewer loopholes. (Full argument below in [The Estate Tax Question](#the-estate-tax-question).)
 
-**Twelve special exclusions and preferences are replaced by the universal exemption and the five rules.** Some are replaced by the larger universal exemption; others fall away because Rule 3 ends the deferral games. The most significant:
+**Twelve special exclusions and preferences are replaced by the universal exemption and the four rules.** Some are replaced by the larger universal exemption; others fall away because Rule 3 ends the deferral games. The most significant:
 
 - **Stepped-up basis at death** — the most “valuable” provision in the entire tax code. Heirs inherit appreciated assets with the basis reset to current market value, erasing a lifetime of unrealized gains. Eliminated by Rule 3 (death is a realization event).
 
@@ -84,7 +82,7 @@ The five rules outlined above make entire categories of tax law redundant and al
 
 - **[Section 121](https://www.law.cornell.edu/uscode/text/26/121)** — the primary home sale exclusion ($250K single / $500K married). Still helpful, but narrow: it covers your house and nothing else. Under this framework, the universal exemption is 8x larger and covers your home, your stocks, your small business, and your rental properties.
 
-- **[Section 1031](https://www.law.cornell.edu/uscode/text/26/1031) like-kind exchanges** — the real estate deferral mechanism that lets investors roll gains into new properties tax-free, with help from an industry of "qualified intermediaries" who hold money in escrow during the 45-day rollover window. Eliminated by Rule 3 (no more deferral). The money will still flow; investors will just pay tax on real gains when they realize them.
+- **[Section 1031](https://www.law.cornell.edu/uscode/text/26/1031) like-kind exchanges** — the real estate deferral mechanism that lets investors roll gains into new properties tax-free, with help from an industry of "qualified intermediaries" who hold money in escrow during the 45-day rollover window. Eliminated by Rule 3 (no more deferral). The money will still flow; investors will just pay tax on their gains when they realize them.
 
 - **GRATs, dynasty trusts, and valuation discounts** — the estate planning toolkit that lets ultra-wealthy families transfer hundreds of millions to heirs with little or no tax. [The Walton family used GRATs to transfer billions with zero gift tax liability.](https://www.bloomberg.com/graphics/infographics/how-to-preserve-a-family-fortune-through-tax-tricks.html) These structures work by exploiting the gap between estate tax and income tax, and by deferring realization indefinitely. Eliminated by Rule 3 (gifts and trust transfers are realization events; no more indefinite deferral).
 
@@ -100,7 +98,7 @@ In addition, I believe this proposal obviates the need for a wealth tax. This fr
 
 This section runs the numbers for a range of taxpayers and scenarios.
 
-**A homeowner** who sells their primary residence for a $250,000 real gain (after inflation adjustment): $0 tax under current law (due to the Section 121 primary residence exclusion), $0 under this framework (assuming still under the lifetime exemption). **No change.** The exemption now covers all asset types, not just housing.
+**A homeowner** who sells their primary residence for a $250,000 gain: $0 tax under current law (due to the Section 121 primary residence exclusion), $0 under this framework (assuming still under the lifetime exemption). **No change.** The exemption now covers all asset types, not just housing.
 
 **A retiree** who saved diligently for 40 years and accumulated $400,000 of appreciated stock in a taxable brokerage account (in addition to her 401(k) and IRA), realized over a 20-year retirement: Under current law, about $60,000 in capital gains tax (15% LTCG bracket, well below the NIIT threshold). Under this framework, $0. **$60,000 less.** The entire amount falls within the lifetime exemption. The "lifetime" in "Lifetime Gains Framework" is literal. Gains accumulated over a career of saving are not penalized by being realized all at once.
 
@@ -110,13 +108,13 @@ This section runs the numbers for a range of taxpayers and scenarios.
 
 **An angel investor** who writes ten $25,000 checks into friends' startups over twenty years. Eight go to zero, one returns $100K, one returns $2 million: Her gross gains are about $2.05M, but the $200K of losses on the eight failures carry forward (same as current law), leaving roughly $1.85M in net lifetime gains. Under current law, about $440,000 in capital gains tax. Under this framework, if these are her only lifetime gains, $0 — the net sits just under the $2M exemption. **$440,000 less.** And here's the part that matters for a serial investor who's *already* used up her exemption: that $1.85M lands in the phase-in zone at an average rate under 10%, so about $157,000 — still roughly $280,000 less than current law. The framework rewards distributed, friends-and-family risk-taking whether or not she's done it before.
 
-**A real estate investor** who owns three rental properties worth $2.5 million combined, with $1 million in real (inflation-adjusted) appreciation, and sells them in retirement: Under current law with 1031 exchanges used throughout the holding period, she could defer indefinitely; without 1031, she would owe about $238,000. Under this framework, $0. **$238,000 less.** She pays no tax for the first time because the exemption is universal, not locked to a primary residence.
+**A real estate investor** who owns three rental properties worth $2.5 million combined, with $1 million in appreciation, and sells them in retirement: Under current law with 1031 exchanges used throughout the holding period, she could defer indefinitely; without 1031, she would owe about $238,000. Under this framework, $0. **$238,000 less.** She pays no tax for the first time because the exemption is universal, not locked to a primary residence.
 
-**A couple selling a long-held family business** for $6 million (basis $500K, held 30 years, most appreciation is inflation): After CPI adjustment, the real gain is about $3.5 million. Under current law, which doesn't index for inflation, they pay roughly $1.3 million in capital gains tax on the full nominal $5.5M gain (at 23.8%) — a gain that includes $2 million of pure inflation. Under this framework, the $4M married exemption covers the entire real gain; they pay $0. **$1.3 million less.** This is the archetype from the opening: the couple who spent 30 years building a business paying tax on decades of inflation. The framework fixes it.
+**A couple selling a long-held family business** for $6 million (basis $500K, held 30 years): Under current law, they pay roughly $1.3 million in capital gains tax on the $5.5M gain (at 23.8%), even though about $550,000 of that "gain" is just 30 years of inflation. Under this framework, the $4M married exemption (which itself rises with inflation every year) absorbs most of it. The last $1.5M lands at the bottom of the phase-in zone, at an average rate of about 3.5%: roughly $52,000. **$1.26 million less.** The framework doesn't index their basis, but the exemption does that job for them, and then some.
 
 **An early startup employee** (not a founder) who joined a startup at year 2, exercised $15K in options, and walks away after IPO with $3M in gains: Under current law, the employee doesn't qualify for QSBS (stock acquired via options has complex rules) and pays about $714,000. Under this framework, about $46,000 (the first $2M is exempt; the remaining $1M sits in the phase-in zone at an average rate of 4.6%). **$668,000 less.** The framework treats early employees the same as founders. The current system doesn't.
 
-**A founder whose exit doesn't make headlines** who builds a company over eight years and exits for $2.8 million in real gains: Under current law, if they don't qualify for QSBS (and most founders don't, because it requires a C-corp structure, a $75 million gross asset test, a 3-5 year tiered holding period, and an active business test), they pay roughly $666,000 (the $2.8M lump pierces the 20% LTCG bracket and the NIIT threshold, so the gain is taxed at the full 23.8% top combined rate). Under this framework, approximately $30,000 (the first $2M is exempt; the remaining $800K sits in the phase-in zone at an average rate of 3.7%). **$636,000 less.** The exemption covers most of the gain.
+**A founder whose exit doesn't make headlines** who builds a company over eight years and exits for $2.8 million in gains: Under current law, if they don't qualify for QSBS (and most founders don't, because it requires a C-corp structure, a $75 million gross asset test, a 3-5 year tiered holding period, and an active business test), they pay roughly $666,000 (the $2.8M lump pierces the 20% LTCG bracket and the NIIT threshold, so the gain is taxed at the full 23.8% top combined rate). Under this framework, approximately $30,000 (the first $2M is exempt; the remaining $800K sits in the phase-in zone at an average rate of 3.7%). **$636,000 less.** The exemption covers most of the gain.
 
 **A successful VC-backed founder with a $19 million exit:** Under current law, about $4.5 million in tax. Under this framework, about $5.55 million. **$1.05 million more,** which buys a dramatically simpler system: the founder never checks for AMT, calculates NIIT, or attempts QSBS qualification. No planning fees, no entity restructuring, no five-year holding-period calendar on the wall.
 
@@ -147,6 +145,13 @@ This framework replaces all of it with a mechanism that actually collects: death
 Here's the elegant part. Today, a family lowballs the value of a closely-held business or an artwork to shrink the estate, and nothing pushes back — the IRS is the only party who wants a higher number. Under this framework, the date-of-death valuation does double duty: it's the decedent's sale price *and* the heir's new cost basis. Lowball it and you shave the final return today, but you hand the heir a lower basis — so the heir will now realize a bigger gain, owe a bigger tax, and burn more of their own lifetime exemption doing it. The two sides of the family are no longer on the same team, which is a feature. The number polices itself, the way an arm's-length sale does, because someone always has a stake in pushing it up. Dynasty trusts lose their magic for the same reason: trust assets are deemed realized at each generational transfer, so wealth can't skip a generation untaxed.
 
 The liquidity objection (how do heirs pay on an illiquid farm or business without a fire sale?) has a clean answer: a 15-year IRS lien, like existing estate-tax installment plans. The heir pays out of operating cash flow over fifteen years; a business that genuinely can't service that has a valuation problem, not a liquidity crisis. So the trade is simple — abolish a tax that collects [$20-25 billion a year](https://taxpolicycenter.org/briefing-book/how-many-people-pay-estate-tax) badly, replace it with one that collects three to five times more from the estates that matter. Progressives get more revenue and no escape routes. Conservatives get the repeal they've wanted for a generation. (Though I am cognizant that Conservatives will most likely dust off their “Death Tax” propaganda to oppose this approach.)
+
+**Yeah, but what about the widow?** Picture a couple who own a farm with $8 million of gain baked in. The husband dies. If his death triggered the tax, his widow would get a $1.48 million bill while she's still running the farm (and still grieving). That would be a terrible rule, so the framework doesn't have it. Two things happen instead:
+
+- **Rollover.** Anything left to a surviving spouse isn't taxed at the first death. She keeps the original basis, and the gain gets taxed when she sells, or at her own death.
+- **Portability.** Whatever exemption he didn't use transfers to her automatically. She keeps the couple's full $4M / $12M schedule, as if they'd never stopped filing jointly.
+
+When she eventually dies and the kids inherit the farm, the bill is about $370,000. Check it: that's exactly what the couple would have owed selling the farm together while both were alive. Without portability it would be four times higher. None of this is new, by the way. The estate tax has had an unlimited marital deduction since 1981 and portable exemptions since 2010. The framework keeps the two good ideas and drops the rest.
 
 A scope note: the estate tax's historical job was catching wealth the income tax never touched, and that's the job it failed at and the job this framework takes over: tax the appreciation at realization, no step-up, no discount games. Whether inheriting $50 million should *itself* count as income to the recipient (the way a $50 million salary does) is a different question. NYU's Lily Batchelder has made [the rigorous case](https://www.hamiltonproject.org/publication/policy-proposal/leveling-the-playing-field-between-inherited-income-and-income-from-work-through-an-inheritance-tax/) for taxing inheritances as income above a high threshold. This framework is deliberately silent on that question. Nothing here forecloses it, and nothing here requires it.
 
@@ -208,11 +213,31 @@ This is the question every homeowner will ask, and the answer is: you're almost 
 
 Under current law, the primary residence exclusion lets you sell your home tax-free up to $250K in gains ($500K married). That sounds generous, but it only covers your house. Not your stock portfolio, not your small business, not your rental property. Under this framework, the $2M lifetime exemption ($4M married) covers *all* of it. A couple who sells their home for a $400K gain, later sells stock for $200K, and eventually sells a small business for $800K pays $0 on all of it. The exemption is eight times larger and infinitely more flexible than the provision it replaces.
 
-One group deserves an honest acknowledgment: homeowners in expensive coastal markets with large nominal gains on a primary residence they bought in a hot market. A couple who bought a house in Boston or San Francisco in 2005 for $800K and sells in 2026 for $2.2M has a nominal gain of $1.4M. Under Rule 4's CPI adjustment, their real gain drops to roughly $1M. That's still above the current $500K married exclusion, but it fits comfortably within the $4M married lifetime exemption (leaving $3M of headroom for future gains). These households are rare in absolute terms (primary residences with $1M+ real gains are a small slice of American homeowners), but they are concentrated in politically vocal places. They are still better off than under current law in nearly all cases, because the lifetime exemption covers all future capital gains from any source, not just housing. But the home sale transaction itself will feel different, and that's worth naming honestly.
+One group deserves an honest acknowledgment: homeowners in expensive coastal markets with large nominal gains on a primary residence they bought in a hot market. A couple who bought a house in Boston or San Francisco in 2005 for $800K and sells in 2026 for $2.2M has a gain of $1.4M. That's well above the current $500K married exclusion, but it fits comfortably within the $4M married lifetime exemption (leaving $2.6M of headroom for future gains). These households are rare in absolute terms (primary residences with $1M+ gains are a small slice of American homeowners), but they are concentrated in politically vocal places. They are still better off than under current law in nearly all cases, because the lifetime exemption covers all future capital gains from any source, not just housing. But the home sale transaction itself will feel different, and that's worth naming honestly.
 
 The more interesting question is what happens to real estate *markets*. Currently, two provisions (like-kind exchange deferrals and stepped-up basis at death) combine to create "capital paralysis" in investment real estate. Investors hold aging properties for decades, not because they're the best investment, but because selling triggers a tax bill that dying doesn't. This locks up inventory, inflates prices, and rewards inertia over efficiency. Eliminating both provisions simultaneously forces investment-grade real estate back into the market. This increased supply puts downward pressure on prices for rentals and commercial space, improving affordability.
 
 The tax intermediary industry that exists to facilitate these deferrals (a multi-billion-dollar ecosystem of qualified intermediaries, accommodators, and specialist attorneys) will shrink. That is a feature, not a bug. The fees they collect are a deadweight cost of navigating complexity that this framework eliminates.
+
+---
+
+## Aren't You Taxing Phantom Gains?
+
+If your house doubled in price because everything doubled in price, you didn't really gain anything. So shouldn't your cost basis be adjusted for inflation?
+
+I wrestled with this one, and the first version of this framework I published did exactly that (basis indexed to CPI was the original Rule 4). On paper it's the fair answer. I took it out anyway, because it loses on all four tenets.
+
+**Radical simplicity.** Indexing means tracking the purchase month of every lot you've ever owned (plus every kitchen remodel) going back decades. It also opens a new game: borrow in nominal dollars, deduct the interest in nominal dollars, get taxed only on "real" gains, and profit from inflation twice. Closing that means indexing debt too. That's a lot of machinery for one rule.
+
+**Fiscal durability.** It costs $30-60 billion a year. That's the biggest single giveback in the framework after the exemption itself.
+
+**Fuel the climb.** This is the one that surprised me. Indexing sounds like it's for regular families, but the exemption already covers them, and the exemption itself rises with inflation every year (just like tax brackets). Check it: a house bought for $200,000 in 1995 and sold for $600,000 today owes $0 with indexing and $0 without. Indexing only pays off above the exemption, and it pays off most on big, old fortunes. When the Penn Wharton Budget Model scored basis indexing in 2018, [86% of the benefit went to the top 1%](https://budgetmodel.wharton.upenn.edu/issues/2018/7/31/86-of-gains-indexing-capital-gains-goes-to-top-1). That's exactly the dynastic compounding this framework is trying to stop.
+
+**Reward innovation.** Founders and early employees have a cost basis near zero. Inflation-adjusting zero is still zero.
+
+Yeah, but what about someone who's held an asset for decades? They already get a big break: decades of untaxed compounding. For most investments, that's worth more than inflation takes away. Take $1 million that grows to $5 million over 20 years, taxed at the full 37%, with 2.5% inflation. Measured against the inflation-adjusted annual return, the tax takes about 32%, not 37%.
+
+The honest weak spot is a slow-growing asset held a long time (farmland, an old building) by someone already well above the exemption. Take $1 million growing 4% a year for 20 years: measured the same way, the tax takes about 77% of the real return. That's ugly, and I won't pretend otherwise. But it's a narrow group, and two other rules soften it: a surviving spouse keeps the couple's full exemption, and heirs get 15 years to pay. If it needs more, the fix should be aimed at that case, not a $30-60 billion break that mostly goes to the top 1%.
 
 ---
 
@@ -241,11 +266,10 @@ The tax intermediary industry that exists to facilitate these deferrals (a multi
 | Estate tax repeal | $20B | $25B |
 | AMT repeal | $15B | $20B |
 | NIIT repeal | $15B | $25B |
-| CPI indexing of basis | $30B | $60B |
 | Universal lifetime exemption (absorbs most of current capital gains base, including home gains) | $75B | $125B |
-| **Total gross reductions** | **$155B** | **$255B** |
+| **Total gross reductions** | **$125B** | **$195B** |
 
-**Net annual revenue change: $45B to $170B, midpoint approximately $108B.**
+**Net annual revenue change: $75B to $230B, midpoint approximately $153B.** (An earlier version indexed cost basis to inflation, which cost $30-60B a year. See [Aren't You Taxing Phantom Gains?](#arent-you-taxing-phantom-gains) for why it's out.)
 
 Under the framework's comprehensive exit closure (Rule 3), actual collections may outperform standard elasticity models. Standard scoring assumes taxpayers will find new ways to avoid taxes when old ones are closed. The framework's architecture removes most of those pathways, suggesting the actual revenue outcome may sit closer to the upper end of this range than to the midpoint.
 
@@ -262,11 +286,11 @@ The $2M/$6M anchors are a stake in the ground, not a dogma. Here is the same fra
 | The $2.8M founder pays | $200K | **$30K** | $0 |
 | The $19M founder pays | $6.1M | **$5.6M** | $5.0M |
 | The $95M founder pays | $34.2M | **$33.7M** | $33.1M |
-| Est. net annual revenue | $70-195B (mid ~$135B) | **$45-170B (mid ~$108B)** | $35-160B (mid ~$98B) |
+| Est. net annual revenue | $100-255B (mid ~$178B) | **$75-230B (mid ~$153B)** | $65-220B (mid ~$143B) |
 
 Notice what moves and what doesn't. The $95 million exit pays within 3% of the same tax under all three calibrations, because at that scale the exemption is a rounding error. What the dial actually controls is the experience of the $2M-$20M band (the successful-but-not-legendary exits) and roughly $35 billion a year of revenue between the endpoints. The big money ($75-100B from death-as-realization, $25-50B from closing buy-borrow-die) barely notices the calibration at all, because it comes from closing the exits, not from where the exemption sits. That's worth internalizing before arguing about the anchors: **the revenue lives in the exits.**
 
-This gets roughly 10-15% of the way to a sustainable federal budget from a single reform. The federal deficit exceeds $2 trillion annually; closing that gap requires a combination of tax reform, entitlement reform, and spending discipline. Most economists agree that [stabilizing the debt-to-GDP ratio requires deficit reduction on the order of $800 billion to $1 trillion per year](https://www.americanprogress.org/article/what-would-it-take-to-stabilize-the-debt-to-gdp-ratio/). This framework gets roughly 10-15% of the way there.
+This gets roughly 15-20% of the way to a sustainable federal budget from a single reform. The federal deficit exceeds $2 trillion annually; closing that gap requires a combination of tax reform, entitlement reform, and spending discipline. Most economists agree that [stabilizing the debt-to-GDP ratio requires deficit reduction on the order of $800 billion to $1 trillion per year](https://www.americanprogress.org/article/what-would-it-take-to-stabilize-the-debt-to-gdp-ratio/). This framework gets roughly 15-20% of the way there.
 
 One important implementation detail: on the day of enactment, everyone's lifetime counter starts at $0. Pre-enactment gains are not retroactively counted. This means investors who anticipate the change will harvest gains before enactment to lock in current rates, which is fine. That pre-enactment selling generates immediate tax revenue on gains that might otherwise have been deferred via stepped-up basis indefinitely. The Treasury benefits either way: from the rush of pre-enactment realizations, or from the new framework's broader base going forward.
 
@@ -298,7 +322,7 @@ These obstacles are real. They are also smaller than they look, because the fram
 
 This is a working proposal, not a finished bill. The architecture is a structural claim. The calibration is deliberately open, and I am asking for input (the "How the Anchors Move the Numbers" table above shows exactly what's at stake in that debate). These are consequential choices that deserve public debate and rigorous scoring, not unilateral declaration.
 
-What I am confident about is the structural claim: that a system built on five rules can replace a system built on four thousand pages, can collect more revenue with fewer escape routes, and can do so in a way that makes the overwhelming majority of American households unambiguously better off.
+What I am confident about is the structural claim: that a system built on four rules can replace a system built on four thousand pages, can collect more revenue with fewer escape routes, and can do so in a way that makes the overwhelming majority of American households unambiguously better off.
 
 If you've read this far, I'm asking three things.
 
@@ -310,7 +334,7 @@ If you've read this far, I'm asking three things.
 
 The tax code is America's most expensive, most consequential piece of technical debt. Every year we don't refactor it, the complexity compounds, the loopholes widen, and the distance between those who can navigate the system and those who cannot grows.
 
-But that distance isn't fixed. It's a design choice. When we refactor the design, the distance closes. These five rules can do that.
+But that distance isn't fixed. It's a design choice. When we refactor the design, the distance closes. These four rules can do that.
 
 ---
 

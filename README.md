@@ -28,7 +28,6 @@ The repo has four working areas, plus the usual Jekyll plumbing.
 ├── drafts/                           # IN-PROGRESS essays. Not in the Jekyll build.
 │
 ├── process/                          # PROJECT DOCS. Not in the Jekyll build.
-│   ├── tenets.md                     #   Canonical design tenets (source of truth)
 │   ├── backlog.md                    #   Done · In Progress · Stubs · Planned · Ideas · Pitch list
 │   ├── decisions-log.md              #   Why we decided what we decided
 │   ├── open-questions.md             #   Unsettled architectural questions
@@ -52,11 +51,9 @@ Everything that's not a published essay is excluded from the Jekyll build via `_
 
 A published essay's URL is `https://www.mattsly.com/fair-and-simple-tax-act/<basename>.html`. **Do not move published essays into a subfolder** — every inbound link breaks. If you need to organize them, add Jekyll permalinks first.
 
-### Tenets are not auto-included
+### Tenets live in the intro essay
 
-The canonical tenets live in `process/tenets.md`. One published file includes the prose verbatim: `index.md` (which is also the intro essay, and also the version copied to Substack).
-
-If you change `process/tenets.md`, update `index.md` in the same commit.
+The tenets live in one place: `index.md` (the intro essay, which is also the version copied to Substack). It is the source of truth. `process/tenets.md` was deprecated on 2026-10-12 and archived as `internal/archive/tenets-superseded.md`.
 
 ### Anything linked from a published doc must itself be published
 

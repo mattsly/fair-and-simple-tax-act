@@ -1,11 +1,11 @@
 ---
 title: Design Principles & Ways of Working
-description: Durable heuristics for designing The Tax Refactor and for collaborating on it. Folded in from the Oct 2026 Claude project merge (see internal/archive/claude-project-handoff-2026-10.md). Tenets live in tenets.md; this file is the "how we decide" layer underneath them.
+description: Durable heuristics for designing The Tax Refactor and for collaborating on it. Folded in from the Oct 2026 Claude project merge (see internal/archive/claude-project-handoff-2026-10.md). Tenets live in index.md (the intro essay); this file is the "how we decide" layer underneath them.
 ---
 
 # Design Principles & Ways of Working
 
-The four tenets (`tenets.md`) say *what* the system optimizes for. These are the
+The four tenets (in `index.md`) say *what* the system optimizes for. These are the
 heuristics we've learned for *how* to design toward them, and how we work.
 
 ## Design principles
@@ -26,7 +26,7 @@ heuristics we've learned for *how* to design toward them, and how we work.
 
 ## Ways of working
 
-- **Source of truth is this repo.** Published essays win on numbers and design choices; `decisions-log.md` / `open-questions.md` / `backlog.md` / `pending.md` govern everything else (rules in `../README.md` and the Claude Project instructions, which live only in the claude.ai Project settings). Claude Project knowledge and memory are views, never a second copy.
+- **Source of truth is this repo.** Published essays win on numbers and design choices; `decisions-log.md` / `open-questions.md` / `backlog.md` / `pending.md` govern everything else (rules in `../README.md` and `../CLAUDE.md`, which the claude.ai Project instructions point to). Claude Project knowledge and memory are views, never a second copy.
 - **Show the math.** Every number in an essay should be reproducible from stated inputs. Matt has caught real errors this way (buy-borrow-die estate tax caveat, the AMT-to-estate-tax causal chain, a CPI adjustment, the "deduction worth nothing" accounting artifact).
 - **Verify citations before publishing.** Flag unverified cites inline ("*verify before publishing*").
 - **Flag scope creep.** Recurring pattern: new essay ideas outpace execution. Park new ideas in `backlog.md` (Idea backlog) rather than starting them; the capital-stack scope decision (2026-07-23) governs what's active.

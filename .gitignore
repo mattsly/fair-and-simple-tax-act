@@ -10,3 +10,7 @@ internal/substack-exports/
 # Claude staging folder for files awaiting deletion, and editor backups
 _to_delete/
 *.bak
+
+# downloaded large PDFs
+research/
+

@@ -11,7 +11,9 @@ exclude:
   - process
   - process-notes
   - internal
+  - research
   - README.md
+  - CLAUDE.md
   - Makefile
   - "*.code-workspace"
   - vendor

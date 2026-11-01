@@ -273,7 +273,7 @@ Finally, I’m doing this as an American citizen and a parent. I’m concerned a
 
 This proposal is an attempt to bring a fresh perspective, without a political agenda, to a system that desperately needs one.
 
-{% include tenets.md %}
+*(Tenets: see `index.md`.)*
 
 ## Proposals
 
@@ -355,3 +355,48 @@ Example (10‑year, 4%): avoiding $6T of cumulative borrowing implies roughly **
 - Bloomberg Tax opinion, "The Real Capital Gains Tax Loophole Isn't Borrowing—It's Dying" — same thesis as Buy Save Die (death exit is the main event). Link/cite or respond; confirms hook is live. [Bloomberg Tax](https://news.bloombergtax.com/daily-tax-report/the-real-capital-gains-tax-loophole-isnt-borrowing-its-dying)
 - Prop 40 (CA billionaire tax) vote is Nov 3, ~4 weeks out; NBC poll: voters back it but it falls short of majority; Berkeley IGS earlier 48/41. [NBC](https://www.nbcnews.com/politics/2026-election/california-poll-voters-back-billionaire-tax-proposal-falls-short-major-rcna600354)
 - 24/7 Wall St (Oct 4): $600K home sale taxed as pure profit w/o receipts — minor hook for basis/recordkeeping complexity argument (LGF exemption covers it). 
+
+## 2026-10-20 — Riedl (Brookings), "The progressive case for Social Security and Medicare reform"
+
+[Link](https://www.brookings.edu/articles/the-progressive-case-for-social-security-and-medicare-reform/) · Jessica Riedl, Oct 14, 2026. Parked-topic reference (FICA/SS), plus two numbers that bear on LGF.
+
+- Trust funds: SS insolvent 2032, Medicare HI 2033. 2026 combined cash shortfall $847B (2.7% GDP), ~half the deficit. 30-yr shortfall $157T ($109T Medicare, $48T SS); ~77-80% of projected deficits.
+- Uncapping payroll tax (cap $184,500) raises ~0.9% GDP, closes ~3/5 of the 1.5% SS gap; Trustees: back in deficit within ~3 years. **Contradicts our old Phase 2 sell above ("fixes it for 75+ years").** Don't reuse that line.
+- Per-person federal spend: $43,700/retiree vs $4,300/child (10:1, Penn-Wharton 2025). Caveat: federal only; K-12 is mostly state/local, so the true ratio is lower.
+- Senior poverty 9.9% (6-7% adjusted) vs 14.3% children. $5.6T/10yr of benefits to seniors with pre-benefit income >$100K.
+- Tax-the-rich menu: all combined ~3.5% GDP (~2.5% after interactions) vs 5.4% long-run need. **Cap gains/dividends as ordinary income for high earners: only 0.16% GDP.** Implication for LGF: pitch it on fairness/simplicity/buy-borrow-die, not as a fiscal fix.
+- Middle-class options earmarked to seniors: +10pt payroll 3.74%, +10pt income 3.47%, 20% VAT 2.80%.
+- Full PDF: `research/ProgressiveCaseforSSandMedicareReform_Rield_202610.pdf`.
+- Lifetime value (Urban/Steuerle-Smith, avg two-earner couple turning 65 in 2025, NPV): SS taxes $824K vs benefits $874K (+6%); Medicare taxes $225K vs net benefits $722K (3.2x). The "50%+ more than contributed" headline is almost all Medicare. High earners typically lose on SS alone.
+- Benefit $ to households with pre-SS income >$100K, next 10 yrs: $4.3T SS + $1.2T Medicare B/D subsidy = $5.6T ($2.0T for >$200K). Max couple benefit: US $93K vs France $69K, Canada $44K, UK $34K (PPP, CRFB).
+- Her high-earner menu (10-yr savings, overlapping, not additive):
+
+| Policy | Savings |
+|---|---|
+| Medicare B/D premiums 25%→40% above $75K/$150K; 35-85%→65-95% higher up | ~$415B |
+| No SS COLA above $100K/$200K household income | ~$470B; >25% of annual SS gap by 2056 |
+| Cap SS at $100K/couple (CRFB) | $100-190B; indexed version closes 1/5 of 75-yr gap |
+| IRMAA-style SS cuts: -15% at $200-300K couple, -30% $300-500K, -40% $500-750K, -50% above | ~$700B |
+| Tax 100% of SS above $100K/$125K | ~$250B |
+| Future retirees: top PIA factor 15%→5% | 0.17% GDP by yr 30 |
+| Future retirees: progressive price indexing, top 40% | 0.3% GDP by yr 30 |
+
+- Gross sum ~$2.0T/10yr (~$200B/yr) before overlap vs a 2036 shortfall of $2.7T/yr. Her own caveat: high-earner trims can't close the gap; eligibility age, broad benefit cuts, and taxes still required. She doesn't size that middle-class piece.
+- Other positions: no grandfathering of boomers (window closed); eliminate SS payroll tax from age 62; "a program for the poor is a poor program" rebutted with existing IRMAA/benefit taxation precedent.
+- **LGF link:** every means test above keys on *realized* retirement income. Buy-borrow-die retirees (live on SBLOC, never sell) show low income and keep full benefits and premium subsidies. Loan-as-realization is what makes her means tests work at the top. Also, if her brackets work like IRMAA (cliffs; paper doesn't say), that's a simplicity-tenet problem: -15% at $200K = ~$15K lost on $1 of income for a $100K-benefit couple.
+
+## 2026-10-26 — Weekly briefing news scan
+
+- Prop 40 support is sliding. UC Berkeley IGS (Sept 28 coverage, Sacramento Bee via CPA Practice Advisor): Prop 40 at 45% (down from 52% in March); Prop 41 37%, Prop 42 43%, >1 in 5 undecided on 41/42. Props 41 and 42 would effectively block 40 if they pass with more votes. IGS co-director: new-tax measures under 50% this close to election tend to fail. [Link](https://www.cpapracticeadvisor.com/?p=190618)
+- Money: opponents >$195M vs backers ~$36M (~5:1). Brin $102M to Building a Better California; 18+ other billionaires on the committee (IPS tally). Opponents also include Newsom, Planned Parenthood of CA, CMA, Hoover economists. Vote is Nov 3 (8 days).
+
+## 2026-11-01 — Sarin, NYT Opinion: "The Trouble With This Popular Progressive Idea"
+
+[Link](https://www.nytimes.com/2026/10/30/opinion/billionaire-wealth-tax-california.html) · Natasha Sarin, "The Opinions" video/podcast transcript, Oct 30, 2026. PDF: `research/Opinion | The Trouble With This Popular Progressive Idea - The New York Times.pdf`. Cited in `drafts/prop-40-essay.md`.
+
+- Position: billionaires "should absolutely be paying a lot more in taxes," but Prop 40 "will backfire."
+- Three problems: (1) flight: seven billionaires have left, "already a third of the entire revenue" Prop 40 could raise; Stanford researchers project a net revenue loss; retroactivity legally shaky; (2) valuation: formula relies on financial statements many private companies don't prepare, with exploitable discretion; (3) liquidity: paying 5% often means selling stakes, sometimes legally restricted.
+- Federal wealth tax has the same problems plus constitutional risk with a 6-3 Court.
+- Her fixes: estate tax with "real bite"; higher corporate tax; tax borrowing against stock ("It's crazy that the very wealthy can borrow to buy yachts or mega-mansions, and ultimately never see any tax bill at all").
+- Closing line, useful for 2028 framing: "if we spend a lot of time and political capital talking about an approach that doesn't work in wealth taxation, we lose the opportunity to talk about the approaches that actually will."
+- LGF fit: 2 of her 3 fixes overlap (death, borrowing), but she strengthens the estate tax where LGF replaces it with realization at death. Corporate tax is out of LGF scope. Potential outreach contact.

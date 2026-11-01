@@ -44,10 +44,18 @@ IRS qualified appraisal infrastructure exists but is thin. If death becomes the 
 ### Does the lifetime counter follow marriage/divorce cleanly?
 Each person has their own $2M exemption. What happens on marriage — do the counters merge? On divorce — do they split? On remarriage — reset, or cumulative?
 
+*Partially resolved 2026-10-14:* death of a spouse is decided (spousal rollover + automatic portability; see `decisions-log.md`). Marriage, divorce, and the single-vs-two-counter architecture remain open (spec Section 3).
+
+### Non-citizen surviving spouse (added 2026-10-14)
+Spousal rollover defers tax to the survivor. If the survivor is not a U.S. citizen, she can leave before the deferred gain is ever collected. Current law handles this with a qualified domestic trust (QDOT) requirement for the marital deduction. Options: require a QDOT-style trust for rollover, or realize at the first death for non-citizen spouses. Tax-lawyer detail; spec-only, not essay.
+
+### State sourcing: should LGF include a national rule pro-rating gains by years of state residency? (added 2026-11-01)
+The Prop 40 draft's compromise now pro-rates gains by residency at the state level: California taxes the share of a gain that accrued during California years, at any realization event (sale, borrowing, gift, death), in both directions. Its 2028 section calls for "one national rule for which state gets to tax a gain." `technical_spec.md` currently says the framework is federal and leaves state capital gains taxes unaffected (Section 0, item 5). Open: should LGF propose a federal sourcing rule (precedent: Congress set one for retirement income in 4 U.S.C. §114, 1996) or stay silent on states? Sub-questions: time-weighted vs. value-at-departure apportionment (time-weighting avoids valuation but misattributes lumpy late gains); holding-period records for pre-enactment assets; credits for tax paid to other states (*Wynne* internal-consistency test).
+
 ## Revenue & Modeling
 
-### Revenue range inconsistency ($45-170B in flagship vs. $85-200B in companion docs)
-The published flagship essay states $45-170B/year, midpoint ~$108B. Internal docs and several drafts cite $85-200B. Per the source-of-truth rule, the flagship number wins; companion docs should be aligned. The range is also still too wide — needs tighter modeling with explicit scenarios (aggressive avoidance, moderate avoidance, full compliance).
+### Revenue range inconsistency ($75-230B in flagship vs. $85-200B in companion docs)
+The flagship essay states $75-230B/year, midpoint ~$153B (was $45-170B / ~$108B before basis indexing was dropped on 2026-10-14). Internal docs and several drafts cite $85-200B. Per the source-of-truth rule, the flagship number wins; companion docs should be aligned. The range is also still too wide — needs tighter modeling with explicit scenarios (aggressive avoidance, moderate avoidance, full compliance).
 
 ### Interaction effects between components
 We've modeled components largely in isolation. When you stack income tax rate table changes with deduction elimination with FICA reform with USA conversion, the interactions are non-trivial. No integrated model yet.
@@ -78,9 +86,6 @@ We've scoped out corporate taxation, but the line between personal and corporate
 ## Legacy Open Questions
 
 *Merged from an older `OpenQuestions.md` brainstorm doc. Some of these may have been resolved since; flagged here so they don't get lost.*
-
-### Is CPI fair to "sweat equity" where the cost basis is $0?
-Founders and early employees who take equity instead of salary have a $0 cost basis on their shares. Indexing to CPI doesn't help them the way it helps someone who actually paid for their assets. Is that fair, or does it need a carve-out?
 
 ### K-1 income treatment
 Pass-through income via K-1s is where a lot of the ultra-wealthy actually get paid. How does the framework handle K-1 distributions vs. the Phase 2 Market Compensation Requirement?

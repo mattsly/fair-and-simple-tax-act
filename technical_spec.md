@@ -1,7 +1,7 @@
 # Lifetime Gains Framework: Technical Specification
 
-**Version:** 0.3 (Draft)
-**Date:** April 24, 2026
+**Version:** 0.5 (Draft)
+**Date:** October 14, 2026
 **Status:** Working document
 
 This document is the canonical source of truth for the framework's mechanics. Related documents are derived from this spec. If a conflict exists, this document governs.
@@ -25,13 +25,15 @@ The framework has two adjustable parameters. All other values are derived or inh
 | Lifetime Exemption | E | $2,000,000 | $4,000,000 | CPI, annually |
 | Phase-Out Ceiling | C | $6,000,000 | $12,000,000 | CPI, annually |
 
+**Indexing.** E and C are CPI-indexed annually using the prior calendar year's year-end CPI-U, paralleling tax brackets and the standard deduction. Cost basis is **not** indexed: gains are measured in nominal dollars, as under current law. (Basis indexing was Rule 4 through v0.4; removed in v0.5, see Section 7.)
+
 The top rate (T) is inherited from the income tax code: currently 37%. It is not a framework parameter.
 
 **Breakeven against current law (informational):** at these parameters, a single filer with cumulative lifetime gains of approximately $11.2M pays the same tax under the framework as under current law's 23.8% top combined LTCG + NIIT rate. Below that cumulative gain, the taxpayer pays less under the framework; above, they pay more.
 
 ---
 
-## 2. The Five Rules
+## 2. The Four Rules
 
 ### Rule 1: Lifetime Exemption
 
@@ -78,7 +80,7 @@ In addition, **leveraging an appreciated asset as collateral** triggers realizat
    **Carve — pure stock-for-stock reorganizations (§368 continuity-of-interest).** One narrow exchange is *not* an exit: a passive shareholder whose shares are swapped for acquirer shares in an all-stock merger receives no cash and no asset they can independently consume or control. Their illiquid holding is merely transformed. Forcing realization here creates a tax bill with no means to pay it and would freeze ordinary M&A. Treatment: **carryover basis and carryover lifetime counter into the new shares, no step-up.** This is deferral, not forgiveness — the embedded gain rides into the new paper and is taxed at the real exit (sale, borrowing, gift, or death). The operative line is the framework's own test: realization occurs when an exchange yields cash, a consumable/controllable asset, or cashes out a counterparty; a pure reorganization does none of these. Any cash or non-stock consideration received ("boot") is realized dollar-for-dollar.
 
    *Why this carve doesn't reopen buy-borrow-die:* a holder could roll appreciated stock through serial reorganizations and never sell — but the moment they borrow against the new shares, Rule 3's borrowing trigger fires. The reorganization carve is safe *only because* the borrowing rule already closes that exit. Absent Rule 3's borrowing leg, this carve would be a hole; with it, it is not.
-2. **Death.** All unrealized gains are deemed realized on the decedent's final return. Heirs receive basis at date-of-death fair market value. Follows the Canadian model (in use since 1972).
+2. **Death.** All unrealized gains are deemed realized on the decedent's final return. Heirs receive basis at date-of-death fair market value. Follows the Canadian model (in use since 1972). **Exception (v0.5): assets passing to a surviving spouse roll over** with carryover basis, and the decedent's unused exemption and phase-in room port to the survivor. See Section 3, "Death of a spouse."
 3. **Gift.** The donor is taxed on unrealized gains at the time of transfer, using the donor's lifetime counter. Recipient receives basis at gift-date fair market value. Annual gift exclusion ($19K/person/year) retained for administrative simplicity.
 
    **Gift valuation:** For publicly traded securities, FMV is market price. For illiquid assets, existing IRS qualified appraisal requirements and valuation enforcement (Revenue Ruling 59-60) apply. Critically, the elimination of stepped-up basis creates a natural tension between donor and recipient that discourages undervaluation: if the donor lowballs the gift's FMV, they pay less tax now — but the recipient inherits a lower basis and pays correspondingly more tax upon eventual sale or death. The total tax collected is approximately the same regardless of the stated gift value. Under current law, this tension does not exist because stepped-up basis at death eliminates the deferred tax entirely, making donor and recipient cooperative parties in undervaluation.
@@ -108,7 +110,7 @@ In all cases, gains within remaining exemption headroom are tax-free; gains abov
 2. **The donor's lifetime capital gains counter is increased** by the realized gain, consuming exemption headroom exactly as any other gift would.
 3. **The income tax deduction is the asset's fair market value**, unchanged from current law. Because the gain has now been taxed, the FMV deduction is no longer a double benefit.
 
-**Worked example.** Donor contributes $1,000,000 of appreciated stock with a CPI-adjusted basis of $100,000 (gain $900,000).
+**Worked example.** Donor contributes $1,000,000 of appreciated stock with a basis of $100,000 (gain $900,000).
 
 | Donor position | Gains tax | FMV deduction value | Net cost of the gift |
 |---|---|---|---|
@@ -123,31 +125,9 @@ This makes appreciated-property giving exactly as subsidized as cash giving by t
 
 **Open — deduction vs. credit.** The FMV *deduction* above assumes current income-tax architecture. Under the project's income tax proposal, all deductions are eliminated and charitable giving becomes a 25% credit capped at 3% of tax liability. Pairing realization with a capped credit is a materially different (and far less generous) policy than pairing it with an FMV deduction, and that interaction is unresolved. See `process/open-questions.md`.
 
-### Rule 4: CPI-Indexed Basis
+### Rule 4: Roth Reform
 
-Cost basis is fully adjusted for inflation using the Consumer Price Index:
-
-```text
-adjusted_basis = original_basis × (CPI_sale / CPI_purchase)
-```
-
-**Symmetry by design:** CPI adjustment applies universally to all transactions, whether sold at a gain or a loss. Because terminal realization (Rule 3) ensures deferred gains are eventually taxed, asymmetric rules to handicap tax-loss harvesting are unnecessary. The framework taxes only real economic gains and recognizes only real economic losses.
-
-For assets acquired by gift or deemed realization at death, the basis date resets to the transfer date.
-
-**CPI mechanics:**
-
-- **Index.** The all-urban consumer CPI-U published by the Bureau of Labor Statistics is the reference series. For months pre-dating CPI-U coverage, Treasury specifies the analogous historical series (same approach as existing indexed provisions such as Social Security).
-- **Computation timing.** CPI adjustment is computed at the time of realization (sale, death, gift, or borrowing), using the CPI value for the realization month and the CPI value for the purchase month. No annual mark-to-inflation is required on unsold positions.
-- **Lot-level indexing.** Each tax lot is indexed independently based on its own purchase date. Standard broker lot-tracking infrastructure (already used for specific-identification sales) accommodates this without material change.
-- **Lump-sum acquisitions.** For assets acquired in multiple installments (dollar-cost averaging, reinvested dividends, stock grants over a vesting schedule), each installment is a separate lot indexed from its own acquisition date.
-- **Fractional shares.** Indexed consistently with the full lot; no special rounding rules beyond existing broker conventions.
-- **Broker reporting.** Brokers already report cost basis to the IRS under Section 6045(g). The framework extends this obligation to include the purchase-month CPI value, enabling brokers to compute the CPI-adjusted basis and real gain automatically. Legacy lots acquired before reporting requirements (pre-2011 for equities) retain the existing taxpayer-reported basis approach, with CPI adjustment applied against the stated purchase date.
-- **Parameter indexing (separate from basis).** The exemption (E) and ceiling (C) are also CPI-indexed, but on an annual basis using the prior calendar year's year-end CPI. This parallels existing treatment of tax brackets and standard deduction.
-
-### Rule 5: Roth Reform
-
-> **Update (July 2026):** Rule 5 is superseded by the Universal Savings Account design in the forthcoming "One Account to Rule Them All" proposal, which absorbs the $5M balance cap (one cap, living in the USA) and replaces Roth-specific reform with account consolidation. The text below is retained as the original standalone design; it applies only if the LGF is enacted without the USA proposal.
+> **Update (July 2026):** This rule (Rule 5 before v0.5) is superseded by the Universal Savings Account design in the forthcoming "One Account to Rule Them All" proposal, which absorbs the $5M balance cap (one cap, living in the USA) and replaces Roth-specific reform with account consolidation. The text below is retained as the original standalone design; it applies only if the LGF is enacted without the USA proposal.
 
 Four changes to Roth IRAs:
 
@@ -172,13 +152,13 @@ The lifetime counter is the core tracking mechanism that determines exemption us
 |---|---|
 | Scope | Per individual |
 | Starting value | $0 at enactment (for existing taxpayers) or $0 at birth (for post-enactment taxpayers) |
-| Increments | Net realized gains (after CPI adjustment) within each calendar year |
-| Decrements | Net realized losses (after CPI adjustment) within each calendar year |
+| Increments | Net realized gains within each calendar year |
+| Decrements | Net realized losses within each calendar year |
 | Negative floor | -E (-$2M individual, -$4M MFJ) |
 | Annual netting | Losses offset gains without limit within each year (same as current law) |
 | Ordinary income offset | Up to $3,000/year of net capital losses can offset ordinary income (same as current law) |
 | Loss carryforward | None needed — the counter itself is the carryforward |
-| CPI treatment | Both gains and losses enter at real (CPI-adjusted) value |
+| Basis | Nominal cost basis (not inflation-indexed); only E and C are indexed |
 
 **Marriage:**
 
@@ -191,12 +171,38 @@ The lifetime counter is the core tracking mechanism that determines exemption us
 - Each spouse retains their individual counter
 - Negative counters floor at $0 upon divorce
 
+**Death of a spouse (added v0.5):**
+
+Without these rules, the first death in a marriage would trigger realization on the decedent's assets against a single $2M / $6M schedule, and the survivor would then face her own single schedule at the second death. A couple that enjoyed the $4M / $12M joint schedule for decades would lose half of it at the worst possible moment. Current law already avoids this for the estate tax (unlimited marital deduction since 1981, portable exemption since 2010). The framework keeps both ideas.
+
+- **Spousal rollover.** Assets passing at death to a surviving spouse (outright, or to a trust whose only lifetime beneficiary is the spouse) are not a realization event. The survivor takes the decedent's basis: carryover, no step-up. This extends the existing rule that spousal transfers during marriage are not realization events. It is deferral, not forgiveness. The gain is realized when the survivor sells, gifts, borrows against, or dies holding the asset.
+- **Portability.** Assets passing to anyone other than the spouse are realized on the decedent's final return as usual. Whatever room the decedent did not use then transfers to the survivor, automatically (no election; it is computed from the final return). With c_d = the decedent's counter after the final return:
+  - Ported exemption: P_E = min(E, max(0, E − c_d))
+  - Ported ceiling room: P_C = min(C, max(0, C − c_d))
+  - Survivor's schedule: E′ = E + P_E and C′ = C + P_C. The Rule 2 rate still runs linearly from 0% at E′ to T at C′.
+- **Effect.** If the decedent used none of their room, the survivor keeps the couple's full $4M / $12M schedule, so the total tax at the second death matches what the couple would have paid filing jointly. Ported amounts are CPI-indexed from the date of death, like E and C.
+- **Losses don't port.** A negative counter (banked losses) dies with the decedent, same as current law, where a decedent's capital loss carryforwards expire. The min(E, ·) and min(C, ·) caps enforce this.
+- **Remarriage.** A survivor can hold ported room from the most recently deceased spouse only (mirrors the estate tax's "last deceased spouse" rule for portable exemptions). Ported room already used stays used. This prevents stacking exemptions through serial marriages.
+
+**Worked example.** A couple owns a farm with $8M of gain; neither spouse has used any exemption. The husband dies and leaves the farm to his wife. Years later she dies and the farm passes to their children (assume no further appreciation).
+
+| Treatment | Tax at first death | Tax at second death | Total |
+|---|---|---|---|
+| No rollover, no portability (farm realized against his single $2M / $6M schedule) | $1.48M | $0 (heirs' basis already stepped to FMV) | $1.48M |
+| Rollover only (her single $2M / $6M schedule at second death) | $0 | $1.48M | $1.48M |
+| **Rollover + portability (her schedule becomes $4M / $12M)** | **$0** | **$370K** | **$370K** |
+| Reference: couple realizes the same $8M while both alive, filing jointly | | | $370K |
+
+Math for the portability row: band $4M to $8M, rate at $8M = 37% × (8 − 4) / (12 − 4) = 18.5%, average 9.25% × $4M = $370K.
+
+*Revenue note:* not separately modeled. The main effect is timing (death-realization revenue on married decedents shifts to the second death), and the current-law baseline already has the same deferral via the marital deduction.
+
 **Qualified dividends:** Count against the lifetime counter and are taxed on the same sliding scale. Ordinary dividends taxed as ordinary income (unchanged).
 
 **Open design decision — MFJ counter architecture:** Two viable designs exist for married filers, each with tradeoffs:
 
 1. *Two per-spouse counters (current spec).* Each spouse has a personal counter tracked from birth/enactment. Joint filing aggregates remaining headroom ($2M + $2M = $4M) and allocates gains 50/50 by default. This preserves individual entitlements across marriage, divorce, and remarriage cleanly, but requires brokerage accounts to track which spouse owns (or is deemed to own) each lot.
-2. *Single combined MFJ counter.* Married couples filing jointly share one $4M counter with no per-spouse allocation. Simpler administratively, but creates asymmetry at divorce (how is a shared counter divided?) and at the death of one spouse (does the surviving spouse inherit the joint counter's remaining headroom, or only their half?).
+2. *Single combined MFJ counter.* Married couples filing jointly share one $4M counter with no per-spouse allocation. Simpler administratively, but creates asymmetry at divorce (how is a shared counter divided?) and at the death of one spouse (does the surviving spouse inherit the joint counter's remaining headroom, or only their half?). Under approach #1 the death case is now resolved by spousal rollover plus portability (above).
 
 The spec currently adopts approach #1. A fuller treatment of marriage mechanics — including titling conventions for joint brokerage accounts, community property state interactions, and prenup overrides — is deferred to a companion marriage-tax proposal.
 
@@ -274,12 +280,11 @@ INPUTS:
   C                = current ceiling (CPI-adjusted)
   T                = top marginal income tax rate
 
-STEP 1: Compute net real gain/loss
+STEP 1: Compute net gain/loss
   net = 0
   For each transaction:
-    cpi_adjusted_basis = purchase_price × (CPI[sale_date] / CPI[purchase_date])
-    real_result = sale_price - cpi_adjusted_basis
-    net = net + real_result
+    result = sale_price - purchase_price
+    net = net + result
 
 STEP 2: Update counter
   counter_end = max(-E, counter_start + net)
@@ -319,7 +324,7 @@ OUTPUT:
 
 ### Worked Example: Successful Founder, Single Filer
 
-A single founder sells her startup in year 10 for a $19,000,000 long-term capital gain (net of CPI adjustment). Her counter started at $0 at enactment and her only prior post-enactment realization was a $500,000 gain three years earlier from a secondary stock sale.
+A single founder sells her startup in year 10 for a $19,000,000 long-term capital gain. Her counter started at $0 at enactment and her only prior post-enactment realization was a $500,000 gain three years earlier from a secondary stock sale.
 
 **Inputs:**
 - counter_start = $500,000
@@ -328,7 +333,7 @@ A single founder sells her startup in year 10 for a $19,000,000 long-term capita
 - C = $6,000,000
 - T = 0.37
 
-**Step 1: Net real gain.** $19,000,000 (already CPI-adjusted at the lot level).
+**Step 1: Net gain.** $19,000,000.
 
 **Step 2: Update counter.** counter_end = $500,000 + $19,000,000 = $19,500,000.
 
@@ -368,7 +373,12 @@ These are acknowledged areas where the spec is incomplete or where reasonable pe
 3. **Backdoor Roth closure mechanics.** The spec says "Traditional-to-Roth conversions are closed." This is a significant change that needs precise statutory language. Does it apply to all conversions, or only above certain thresholds?
 4. **Qualified dividends.** Counted against the lifetime counter — but what about dividends received within the exemption? Presumably tax-free, same as capital gains within the exemption. Confirm.
 5. **State interaction.** The framework is federal. State capital gains taxes (which vary widely) are unaffected. State estate taxes may need separate treatment. (Also addressed in Section 0.)
-6. **MFJ counter architecture.** Two-counter (current spec) vs. single-combined approaches each have edge cases at marriage, divorce, and death. See discussion in Section 3.
+6. **MFJ counter architecture.** Two-counter (current spec) vs. single-combined approaches each have edge cases at marriage and divorce. (Death of a spouse is resolved in v0.5.) See discussion in Section 3.
+7. **Non-citizen surviving spouse.** Current law denies the unlimited marital deduction to a non-citizen spouse unless assets pass through a qualified domestic trust (QDOT), because the survivor could leave the U.S. before the deferred tax is collected. The framework needs the same guard for spousal rollover: QDOT-style trust, or realization at the first death. Not yet specified.
+
+*Resolved in v0.5:*
+- ~~CPI-indexed basis.~~ Removed (was Rule 4). Basis is nominal; E and C stay CPI-indexed. Reasons: per-lot purchase-month tracking and the nominal-debt arbitrage (simplicity); $30-60B/yr cost (durability); benefit concentrated on large, old fortunes above the exemption, ~86% to the top 1% in PWBM's 2018 score (fuel the climb); near-zero value for zero-basis founders (innovation). Known hard case: low-return assets held for decades above the exemption. See `process/decisions-log.md` (2026-10-14).
+- ~~Death of a spouse.~~ Spousal rollover (carryover basis, no realization) plus automatic portability of the decedent's unused exemption and phase-in room. See Section 3.
 
 *Resolved in v0.3:*
 - ~~Charitable contributions of appreciated assets.~~ **Superseded in v0.4.** Previously resolved as a Rule 3 *exception* with basis-only deduction; charitable transfers are now ordinary Rule 3 realization events with an FMV deduction. See Rule 3 → Charitable Donation Treatment. The deduction-vs-credit interaction with the income tax proposal remains open.

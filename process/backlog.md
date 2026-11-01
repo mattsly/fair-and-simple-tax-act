@@ -6,7 +6,7 @@ Single source of truth for what's done, in-flight, planned, and parked. Merged f
 
 Essays at the repo root, served from mattsly.com and re-posted to [taxrefactor.substack.com](https://taxrefactor.substack.com).
 
-- **index.md** — Intro essay ("Introducing The Tax Refactor"). Lives at the site root. Establishes the project, names the four tenets (canonical prose copied from `process/tenets.md`), and frames the components.
+- **index.md** — Intro essay ("Introducing The Tax Refactor"). Lives at the site root. Establishes the project, names the four tenets (the tenets' source of truth), and frames the components.
 - **lifetime-gains-essay.md** — Flagship. Lifetime capital gains framework with $2M exemption ($4M MFJ), phase-up, four realization events (sale, loan, gift, death).
 - **technical_spec.md** — Implementation details for Lifetime Gains, including zero-gain collateral edge case.
 - **warren-wealth-tax-oped-v7.md** — Op-ed positioning the framework against Warren's wealth tax. Submitted to Boston Globe - March 2026

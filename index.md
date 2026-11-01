@@ -16,52 +16,29 @@ substack_synced: 2026-07-16
 
 **The U.S. tax code is an algorithm. And it is badly broken.**
 
-I have spent twenty years building software. A guiding principle of elegant software design is to resist complexity. Keep the codebase simple, to enable maintainability, reduce regression risk, and mitigate security vulnerabilities. Keep the user interface simple, so customers can learn on their own and reduce training and support costs.
+I have spent twenty years building software. A guiding principle of good software design is to resist complexity. Keep the code simple, so it's maintainable and secure. Keep the interface simple, so people can use it without a manual.
 
-A tax *code* is a form of technology - basically a collection of algorithms. And yet, how is it that the far more sophisticated capabilities of other technologies in our life (iPhone, Google, AI etc) are so easy to use but understanding and completing one's taxes - what could and should be way simpler - is so hard? Some of us spend hours wading back and forth between screens in TurboTax: uploading PDFs, typing in numbers from a stack of papers on your desk...and watching your total flip from red (owed!) to green (refund!) like a slot machine. Some of us just pay someone a lot of money to...basically do an esoteric form of data entry. And after all that, we still aren't sure if it's right.
+A tax code is software too: a collection of algorithms. And it has a terrible user interface. Some of us spend hours in TurboTax, uploading PDFs, typing in numbers from a stack of papers on the desk...and watching the total flip from red (owed!) to green (refund!) like a slot machine. Some of us pay someone a lot of money to do what is basically an esoteric form of data entry. And after all that, we still aren't sure it's right.
 
-What a terrible "customer" experience, attached to what, for most of us, is the single largest expense of our lives and the most important "product" that we use: our citizenship. Americans spend [6.5 billion hours and over $500 billion annually](https://taxfoundation.org/data/all/federal/irs-tax-compliance-costs/) just complying with the tax code, or 1.9% of GDP in pure deadweight loss. Not building products, not funding factories, not making anyone healthier. Just navigating the system. If I were in charge of a software product with metrics like that, let's just say I would not be looking forward to my next performance review.
+Americans spend [6.5 billion hours and over $500 billion a year](https://taxfoundation.org/data/all/federal/irs-tax-compliance-costs/) just complying with the tax code: 1.9% of GDP. Not building products, not funding factories, not making anyone healthier. Just navigating the system. If I ran a software product with metrics like that, I would not be looking forward to my next performance review.
 
-I've surprised myself this past year with just how fascinated I've become with tax policy. That is not a typo! Our tax system *should* encode our fundamental values as a society into a clean specification and ultimately a simple user interface. This kind of thinking echoes what I've done my whole career building products: starting by asking 'what problems are we solving?' followed by 'what system most efficiently solves them?' And I can't think of a more important 'product' problem to focus on right now.
-
-And, at the risk of a wee bit of hyperbole: the U.S. tax code is the most consequential piece of 'technical debt' in the country.
-
-**The Tax Refactor** is a proposal to overhaul our tax code, built upon four key tenets: simplicity, fiscal durability, economic mobility and innovation (all detailed below). The approach I outline is radical in its means, but pragmatic in its result. There are aspects of what I propose that the political right and left will each like (and not like). I've gotten promising early feedback from policy researchers and several politicians.
-
-## **Why is a Software Guy Writing about Taxes?**
-
-I don't have the usual bonafides to propose detailed tax policies. I'm not an economist, a tax lawyer, a CPA, or a politician. But at this point in my life, I've paid taxes from many different angles: low-paid W-2 teacher, high-paid W-2 software executive, independent consultant, startup employee with options, large tech company employee with options, angel investor, founder with an exit, single filer, married-filing-jointly with dependents...I have seen the good, the bad, the ugly...and the uglier.
-
-And I have shipped high impact software for almost twenty years: software used by tens of millions and generating something around a billion dollars of enterprise value. Eesh that sentence is treading dangerously close to doucheyness (I'm sorry). It's the last one like that, I promise. And to be clear, the last thing I want to do is "Tech-Splain" how to do government. But I do contend that there are principles of good software design and product management that can be applied to tax policy. Experienced product thinkers (like me!) should be in the room when we're designing 21st-century tax infrastructure. Shipping quality software involves the discipline to ask "what's the *simplest* system that does the job?" and to ruthlessly cut everything else. The tax code should be subjected to that discipline.
-
-## **Why Now**
-
-Three converging dynamics make the current approach to federal taxation unsustainable.
-
-**A dire fiscal trajectory.** Servicing the national debt [now exceeds the federal defense budget](https://www.cbo.gov/publication/61172) and is the fastest-growing major category of federal spending. It consumes roughly 18 cents of every dollar of federal tax revenue, up from about 8 cents a decade ago. The annual deficit is roughly 6% of GDP, well above the [3% threshold commonly cited as a target](https://www.crfb.org/papers/case-3-gdp-deficit-target). Meanwhile, [hundreds of billions in taxes owed go uncollected every year](https://www.irs.gov/statistics/irs-the-tax-gap), enabled in large part by the very complexity that makes enforcement impossible. If the trajectory doesn't change, we eventually hit what economists call a debt death spiral: a country borrowing to pay interest on what it already owes, with each rollover demanding higher rates and weaker demand. (For the range of calamitous scenarios, see [CBO's long-term budget projections](https://www.cbo.gov/publication/62044).)
-
-**An economic mobility problem.** [Only 50% of Americans born in 1984 earn more than their parents did at the same age, down from 92% for those born in 1940](https://opportunityinsights.org/paper/the-fading-american-dream/). The tax code isn't the sole cause of this slide (technology, globalization, education gaps all matter), but it's a major engine that perpetuates it: stepped-up basis, a feckless estate tax, infinitely preferential capital gains rates, to name a few.
-
-**The AI transition.** Over the next decade, AI will drive structural economic shifts at a pace the tax code was not built to handle. AI is already doing work once reserved for stable, well-paid professionals, and the pace of layoffs, skill shifts, and retraining may well outrun the policy that exists for the labor market we used to have. Worse: AI's owners are overwhelmingly already-wealthy, so the productivity gains risk pooling exactly where concentration is worst. The system needs the dexterity to respond to those shifts and harness AI's productivity without further exacerbating the previous two challenges.
-
-One more conjecture, more speculative than the others: the complexity of our tax code is also a quiet driver of our toxic political culture. Most of us have just written off the capacity to really understand how our take-home pay is calculated and what our tax bill will be. When citizens [can't follow the math](https://taxfoundation.org/blog/national-tax-poll-understanding-taxes/), they can't meaningfully debate the trade-offs. So "debate" about the tax code becomes a Rorschach test where everyone retreats to partisan clichés. The first step toward better debate is a tax code we can actually understand and meaningfully debate.
-
-No amount of incremental tinkering (aka "hotfixes") will address these challenges. We need a bold approach. A refactor.
+**The Tax Refactor** is my proposal to fix it, built on four tenets: simplicity, fiscal durability, economic mobility, and innovation. It's radical in its means and pragmatic in its results, and there are parts the right and the left will each like (and not like). I've gotten promising early feedback from policy researchers and several politicians.
 
 ## **What Do You Mean by "Refactor"?**
 
-A refactor is necessary because software accrues what engineers call "technical debt": teams under deadline keep shipping quick fixes and new features and never go back to clean up, until the accumulated shortcuts make the whole system brittle. After accruing years of technical debt, the software is "spaghetti code" -- it is messy that every change is risky and every new contributor needs a month just to untangle how a specific component works. 
+Software accrues what engineers call "technical debt": teams under deadline keep shipping quick fixes and new features and never go back to clean up. After enough years, you get "spaghetti code," so tangled that every change is risky and every new contributor needs a month just to figure out how one component works.
 
 The tax code has accrued technical debt at national scale for decades. For example, the Alternative Minimum Tax was a sensible fix in 1969 to stop [155 wealthy households from paying zero](https://taxfoundation.org/taxedu/glossary/alternative-minimum-tax-amt/); decades later it had curdled into a trap for millions of upper-middle-class families it was never meant to catch.
 
-A refactor does not change what the system is fundamentally *for*: in this case, collecting revenue and encoding a few shared priorities. The focus of refactoring is to collapse the duplication, delete the dead code, simplify the logic, so the system still works, just on clean foundations that more people can read and maintain. 
+A refactor doesn't change what a system is fundamentally *for* (in this case, collecting revenue and encoding a few shared priorities). It collapses the duplication, deletes the dead code, and simplifies the logic, so the system still works, just on clean foundations that more people can read and maintain.
 
-Often, executives aren't all that excited about devoting resources to a refactor because it requires resources, and there aren't any new shiny features to announce. And that same dynamic exists with politics. We are far better at adding well-meaning fixes than at removing the ones that are no longer necessary. But once a refactor is complete, you can a) move faster, because the code is easier to work with, and b) sleep better, because fewer code paths mean fewer potential exploits.
-
+Executives are rarely excited about a refactor: it costs resources, and there are no shiny new features to announce. Politics has the same problem. We are far better at adding well-meaning fixes than at removing the ones we no longer need. But once a refactor is done, you can a) move faster, because the code is easier to work with, and b) sleep better, because fewer code paths mean fewer exploits.
 
 ## **The Design Tenets**
 
-This is probably the most important section of this project and, word-for-word, the part I've spent the most time writing. All of the implementation details derive from alignment around these tenets.
+At Amazon, where I worked for four years, teams write down a short set of tenets as guardrails for decisions. Good tenets are opinionated: they help decide what to do and, more importantly, what not to do. And they traditionally end with “unless you know better ones,” which leaves the door open for debate and keeps them from hardening into dogma.
+
+These are the current tenets for the Tax Refactor. Every rate, exemption, and design choice in this project has to trace back to them.
 
 #### **1. Radical Simplicity.**
 
@@ -81,7 +58,7 @@ Risk-taking and entrepreneurship have genuine social value. The framework must p
 
 #### **A note on Tenets 3 and 4.**
 
-The last two tenets (Fuel the Climb, Reward Innovation) are meant to coexist in productive tension, and a quintessentially American one. Anti-dynastic policy, pushed too far, becomes punitive to creative enterprise. Pro-innovation policy, pushed too far, becomes a shelter for inherited wealth, undermining the chance for the next generation to build something of their own. The framework holds this tension in balance.
+The last two tenets (Fuel the Climb, Reward Innovation) pull against each other, on purpose. Anti-dynastic policy, pushed too far, becomes punitive to creative enterprise. Pro-innovation policy, pushed too far, becomes a shelter for inherited wealth, undermining the chance for the next generation to build something of their own. The framework holds this tension in balance.
 
 ## **Where the Refactor Starts: Capital Gains**
 
@@ -89,14 +66,27 @@ Anyone who has led a big refactor will tell you the same thing: don't rewrite ev
 
 For the tax code, that module is capital gains. It's where the code is most tangled: stepped-up basis, QSBS, 1031 exchanges, carried interest, the estate tax, the AMT, the NIIT, each one a patch on a patch. It's where the gap between what the law says and what people actually pay is widest. And it's where Tenets 3 and 4 collide hardest: can new wealth still be built, and can old wealth keep compounding untaxed forever?
 
-**Lifetime Gains Framework:** [Read the essay →](./lifetime-gains-essay.html). Replaces today's patchwork of overlapping capital gains preferences, raises significant revenue, and mitigates the "root cause" of accelerating wealth disparity. A universal exemption on capital gains, with rates that scale up based on cumulative lifetime gains.
+The first proposal is the **Lifetime Gains Framework**: a universal lifetime exemption on capital gains, with rates that rise as your cumulative gains do. It replaces today's patchwork of capital gains preferences, raises more than $100 billion a year in net new revenue, and goes after what I think is the root cause of accelerating wealth disparity. [Read the essay →](./lifetime-gains-essay.html)
 
+More modules will follow, built against the same four tenets. Capital gains comes first because it's where getting it right matters most.
 
-## **About This Project**
+## **Why Now**
 
-By [Matt Sly](https://www.mattsly.com/). I'm a software entrepreneur with twenty years of experience building products used by millions of people.
+**A dire fiscal trajectory.** Interest on the national debt [now exceeds the defense budget](https://www.cbo.gov/publication/61172) and consumes roughly 18 cents of every federal tax dollar, up from about 8 cents a decade ago. The deficit runs about 6% of GDP, double the [3% commonly cited as a target](https://www.crfb.org/papers/case-3-gdp-deficit-target). Meanwhile, [hundreds of billions in taxes owed go uncollected every year](https://www.irs.gov/statistics/irs-the-tax-gap), in large part because complexity makes enforcement so hard. (For the range of bad scenarios, see [CBO's long-term projections](https://www.cbo.gov/publication/62044).)
 
-This project is not affiliated with a political party, campaign, or institution. It is an attempt to apply systems thinking, real-world experience, and honest tradeoffs to a problem that sits at the intersection of economics, equity, and long-term national health.
+**An economic mobility problem.** [Only 50% of Americans born in 1984 earn more than their parents did at the same age, down from 92% for those born in 1940](https://opportunityinsights.org/paper/the-fading-american-dream/). The tax code isn't the sole cause of this slide (technology, globalization, and education gaps all matter), but it's a major engine that perpetuates it: stepped-up basis, a feckless estate tax, and preferential capital gains rates, to name a few.
+
+**The AI transition.** AI is already doing work once reserved for well-paid professionals, and its owners are overwhelmingly already wealthy. If the productivity gains show up as capital gains, a tax code that barely touches capital gains will let them pool exactly where concentration is already worst.
+
+## **Why Is a Software Guy Writing about Taxes?**
+
+I'm not an economist, a tax lawyer, a CPA, or a politician. But I've paid taxes from a lot of angles: low-paid W-2 teacher, high-paid W-2 software executive, independent consultant, startup employee with options, big-tech employee with options, angel investor, founder with an exit, single filer, married filing jointly with dependents...I have seen the good, the bad, the ugly...and the uglier.
+
+And I've spent twenty years shipping software, some of it used by tens of millions of people. The last thing I want to do is "tech-splain" how to do government. But good product design comes down to asking "what's the *simplest* system that does the job?" and ruthlessly cutting everything else. The tax code should be held to that discipline.
+
+This project isn't affiliated with any party, campaign, or institution. It's one person applying systems thinking and real-world experience to a hard problem, in public, with the work shown.
+
+If you read one more thing, make it the [Lifetime Gains essay](./lifetime-gains-essay.html). It's the piece I'm most confident in, so it's the one I most want people to stress-test. This is version one. Tell me where it breaks.
 
 ## **A few disclaimers**
 

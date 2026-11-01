@@ -5,6 +5,8 @@ description: Single source of truth for the four design tenets of The Tax Refact
 
 # The Design Tenets
 
+> **Deprecated 2026-10-12.** The tenets now live only in `index.md` (the intro essay), which is the source of truth. This file is kept for its extra framing (the Isaacson "pursuit of Happiness" opener, the two-pairs framing, the QSBS/carried-interest examples) in case any of it is worth recycling.
+
 > **Source-of-truth note.** This file is the canonical version of the tenets. One published document includes them verbatim and must be kept in sync by hand:
 >
 > - `index.md` (the intro essay; also the landing page; also what gets copied to Substack)

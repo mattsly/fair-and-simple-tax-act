@@ -8,7 +8,7 @@
 
 ## What the project is
 
-The Tax Refactor is a structural overhaul of U.S. federal personal taxation, built across six modular phases that can each be enacted independently but are designed to interoperate. Architectural pattern: "fewer programs, fatter checks" — the tax code collects taxes; subsidies and benefits flow through direct programs run by domain-expert agencies. Design tenets in `tenets.md`: **Radical Simplicity**, **Fiscal Durability**, **Fuel the Climb**, **Reward Innovation**.
+The Tax Refactor is a structural overhaul of U.S. federal personal taxation, built across six modular phases that can each be enacted independently but are designed to interoperate. Architectural pattern: "fewer programs, fatter checks" — the tax code collects taxes; subsidies and benefits flow through direct programs run by domain-expert agencies. Design tenets in `index.md`: **Radical Simplicity**, **Fiscal Durability**, **Fuel the Climb**, **Reward Innovation**.
 
 Public-facing brand: **The Tax Refactor** (Substack). Repo and URL slug remain `fair-and-simple-tax-act` for SEO continuity.
 
@@ -27,14 +27,14 @@ Audience: deliberately cross-partisan. The published essays use a "From the righ
 - Phase-in zone: $2M–$6M single ($4M–$12M MFJ), rate slides 0% → top ordinary
 - Top rate is **pegged** to the top ordinary income rate (modeled as 37% in the published essay; moves to whatever Phase 2 lands on, roughly 43–47%)
 - Realization events: sale (unchanged), death (Canada-style), gift (donor pays at transfer; $19K annual cash exclusion retained), borrowing against appreciated assets (deemed realization with basis step-up)
-- CPI-indexed basis (Rule 4) — eliminates phantom inflation gains
-- Roth Rule 5 in published essay is **superseded** by Phase 5 USA design
+- Basis is **not** inflation-indexed (dropped 2026-10-14); the exemption and ceiling are CPI-indexed
+- Roth rule (Rule 4 since 2026-10-14, formerly Rule 5) in published essay is **superseded** by Phase 5 USA design
 - Implementation: lifetime counter starts at $0 on enactment; no retroactive counting
 - Charitable transfers: **realization events as of Aug 2026** (a charity is a different tax owner). Gain taxed on the sliding scale, counter consumed, FMV deduction retained — net subsidy = rate x basis, phasing in progressively. Deduction-vs-Phase-2-credit interaction open.
 
 **Eliminates.** AMT, NIIT, estate tax, QSBS / Section 1202, Section 121 (home sale exclusion), Section 1031 (like-kind exchanges), stepped-up basis, lifetime gift tax exemption (~$13.6M), carried-interest preference, GRATs and dynasty trusts, Opportunity Zone deferrals, Section 453 installment sales, Section 1256 60/40, the 28% collectibles rate, Section 1244 small business loss treatment.
 
-**Revenue.** $45–170B/yr, midpoint **~$108B**. Phase 2 pin boost adds **~$13–15B** once the top rate moves from 37% baseline to ~43–47%.
+**Revenue.** $75–230B/yr, midpoint **~$153B** (up from $45–170B / ~$108B after dropping basis indexing, 2026-10-14). Phase 2 pin boost adds **~$13–15B** once the top rate moves from 37% baseline to ~43–47%.
 
 **Status.** Published. See `lifetime-gains-essay.md` and `technical_spec.md`.
 
@@ -181,7 +181,7 @@ All itemized deductions (mortgage interest, SALT-as-deduction, etc.), the standa
 A 0% bracket plus three capped credits: charitable (25%, 3% cap), medical (30% refundable, $5K threshold), SALT (25%, ~15% cap via Treasury-maintained presumptive lookup).
 
 **Is the framework revenue-positive?**
-Phase 1 generates ~$108B/yr midpoint. Phase 2 designed roughly revenue-neutral within the phase. Phase 4 is net negative without offsets. Framework's Fiscal Durability claim depends on the integrated case plus growth plus spending discipline (both acknowledged out of scope for this project). Phase 5's account transition is designed PV-neutral (pulls revenue forward for near-term debt paydown; not a net raiser).
+Phase 1 generates ~$153B/yr midpoint. Phase 2 designed roughly revenue-neutral within the phase. Phase 4 is net negative without offsets. Framework's Fiscal Durability claim depends on the integrated case plus growth plus spending discipline (both acknowledged out of scope for this project). Phase 5's account transition is designed PV-neutral (pulls revenue forward for near-term debt paydown; not a net raiser).
 
 **What's out of scope?**
 Corporate taxation (entirely; triples surface area). Healthcare tax treatment (~$300B employer exclusion is the largest single tax expenditure but conflates with healthcare policy).
@@ -219,7 +219,7 @@ Full state in `open-questions.md`. Headline items:
 
 ## Sources of Truth
 
-- **Tenets:** `process/tenets.md` (canonical) ↔ `index.md` (synced by hand; one published verbatim copy)
+- **Tenets:** `index.md` (the intro essay; single source of truth since `process/tenets.md` was deprecated 2026-10-12)
 - **Decisions:** `process/decisions-log.md` — captures the *why* so future-us doesn't relitigate settled ground
 - **Open questions:** `process/open-questions.md`
 - **Backlog (essays / pitch list):** `process/backlog.md`

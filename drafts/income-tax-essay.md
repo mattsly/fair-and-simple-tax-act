@@ -188,7 +188,7 @@ The income tax reform is designed as a simplification and fairness play, not a m
 
 This essay covers one piece of [The Tax Refactor](./index.md). The rate table, deduction elimination, and replacement credits stand on their own, but they're designed to work with companion proposals:
 
-- **[Capital gains reform](./lifetime-gains-essay.md)** (the Lifetime Gains Framework) — five rules that replace the estate tax, the AMT, the NIIT, and twelve special exclusions.
+- **[Capital gains reform](./lifetime-gains-essay.md)** (the Lifetime Gains Framework) — four rules that replace the estate tax, the AMT, the NIIT, and twelve special exclusions.
 - **[FICA reform](./fica-reform-essay.md)** — eliminate employee-side payroll tax, uncap the employer side, simplify Social Security funding.
 - **[Child payment](./child-payment-essay.md)** — consolidate CTC, EITC, and education credits into a single monthly payment per child.
 - **[Universal Savings Account](./universal-savings-account-essay.md)** — replace 15+ savings vehicles with one universal account.

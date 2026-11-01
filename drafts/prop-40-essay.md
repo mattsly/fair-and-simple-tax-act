@@ -1,149 +1,102 @@
-# Nobody Came to the Table (working title)
+# Prop 40 Is the Canary
 
-**Status:** Draft v1, not ready to publish. See Notes for Matt at bottom.
-**Hook:** California Prop 40 vote, Nov 3, 2026. Calendar-locked; publish by ~Oct 20.
+**Status:** Draft v3 (Nov 1, 2026). Matt's edits to v2, with Claude filling the (?) notes. v1 is in git history; Matt's pre-fill version is `prop-40-essay.md.bak` (local, gitignored).
+**Hook:** California Prop 40 vote, Nov 3, 2026. Calendar-locked.
 **Source:** Nicholas Lemann, ["The Battle to Pass a Billionaire Tax,"](https://www.newyorker.com/magazine/2026/10/12/the-battle-to-pass-a-billionaire-tax) *The New Yorker*, Oct 12, 2026 issue.
 **Tenets:** 2 (Fiscal Durability), 3 (Fuel the Climb), 4 (Reward Innovation)
-**Alt titles:** "The Billionaires Had a Seat at the Table. They Ordered a Burrito." / "Right Villain, Wrong Weapon, No Counteroffer" / "Pull Up a Chair"
 **Related:** `dear-tech-bros.md`, `warren-wealth-tax-oped-v7.md`, `lifetime-gains-essay.md` (all published); backlog item #4
+**Open before publishing:** (1) compromise-table revenue ranges are still rough estimates (residency row taken out of the total, Nov 1). Coverage target now sourced: LAO/DHCS coverage losses times KFF per-enrollee cost (Nov 1).
 
 ---
 
-## California's Prop 40 is the wrong weapon. The billionaires fighting it had every chance to offer a better one, and passed.
+## A mess, and a warning
 
-Last fall, Tom Steyer made an offer that his billionaire peers apparently didn't want to hear.
+On Tuesday, Californians vote on Proposition 40: a one-time, 5% tax on the roughly 200 billionaires who lived in the state on January 1st. Backers say it raises up to $100 billion over five years (the state's nonpartisan Legislative Analyst will only commit to ["tens of billions"](https://lao.ca.gov/BallotAnalysis/Proposition?number=40&year=2026)), with 90% going to health care to offset the Medicaid cuts in last year's One Big Beautiful Bill Act.
 
-A union in California had just started gathering signatures for a ballot initiative: a one-time 5% tax on the net worth of every Californian worth more than a billion dollars. Steyer (hedge fund founder, former presidential candidate, very much a billionaire) went to several of the other super-rich Californians who would owe it and made what sounds like the most reasonable pitch in the world:
+The best account of how we got here is Nicholas Lemann's ["The Battle to Pass a Billionaire Tax"](https://www.newyorker.com/magazine/2026/10/12/the-battle-to-pass-a-billionaire-tax) in *The New Yorker*, and nobody comes out of it looking great. Tom Steyer, Prop 40's only known billionaire supporter, says that last fall he asked several of his fellow super-rich Californians to sit down and "come up with something that works from your standpoint and actually addresses the issues." His summary: "They had no interest in doing it." Meanwhile, a [Signal chat of tech billionaires](https://sfstandard.com/2026/06/15/billionaire-tax-battle-signal-chat-california/) floated buying the firm that was gathering the union's signatures and shutting it down.
 
-> "Look, if you don't like this, why don't we sit down and come up with something that works from your standpoint and actually addresses the issues?"
+As I've written before, [wealth taxes are the wrong solution to a real problem](https://taxrefactor.substack.com/p/senator-warren-is-right-about-the), and Prop 40 is a heavy-handed version of one.
 
-Their answer, per Steyer in [this week's *New Yorker*](https://www.newyorker.com/magazine/2026/10/12/the-battle-to-pass-a-billionaire-tax): "They had no interest in doing it."
+But the response to it has been, at best, a missed opportunity to [get in the arena](https://taxrefactor.substack.com/p/dear-tech-bros-stop-whining-about) and, at worst, a cynical manipulation of the political process.
 
-That initiative is now Proposition 40, and Californians vote on it in three weeks. I think it's a bad bill. I also think the way the billionaires have fought it is a bigger mistake than the bill.
+In short, it's a mess, and messes like this don't produce pragmatic answers on inequality or the deficit. It's also a canary in the coal mine. Wealth taxation is headed for the 2028 presidential debates. If this first round ends with both sides more dug in than when it started, the federal round will be even uglier.
 
-## What's on the ballot
+## The supporters have a point, and a design problem
 
-The basics, from the *New Yorker* piece:
+The problem Prop 40 points at is real. Under that law, California stands to lose [tens of billions a year](https://ahea.assembly.ca.gov/system/files/2026-01/department-of-health-care-services-h.r.1-medi-cal-impact-update.pdf) in federal health funding, hospitals are worried, and the very rich really do pay low effective rates. Its backers deserve credit for forcing the conversation. My concern is with the design.
 
-| | Prop 40 |
-|---|---|
-| Who pays | Californians worth $1B+ (roughly 200 people) |
-| Rate | 5% of net worth, one time, payable over five years |
-| Residency test | Retroactive to January 1, 2026 (so you can't dodge it by moving after it passes) |
-| Projected revenue | ~$100B (the authors' estimate) |
-| Where it goes | 90% to health care, backfilling the ~$1T in federal Medicaid cuts from the One Big Beautiful Bill Act. 14 million Californians are on Medicaid. |
-| Odds | Polls show a slight majority of decided voters in favor. Prediction markets give it ~30%. |
+**It's a one-time fix for an ongoing gap.** Federal changes will push [1.4 to 2.1 million Californians off Medi-Cal by mid-2028](https://lao.ca.gov/Publications/Report/5146), and those losses continue after year five. Prop 40 pays out for five years, then stops.
 
-The author is Dave Regan, president of SEIU-UHW, a 120,000-member healthcare union. The drafters are Emmanuel Saez, Gabriel Zucman, and the same crew of law professors who built Elizabeth Warren's wealth tax.
+**"One-time" asks for trust nobody has.** Economists like a true one-time levy because no one can dodge a tax they didn't see coming. But once a state taxes wealth "just this once," every founder plans for the second time. That's the flight problem, and it's why Prop 40 sets its residency date before the vote (a provision headed straight to court). The drafters don't really promise otherwise. Their answer to "one-time" skeptics is that a permanent version could come later, and one of them, David Gamage, has called a state wealth tax a ["demonstration project"](https://www.cpapracticeadvisor.com/?p=191829) for a federal one.
 
-## Right villain, wrong weapon
+**It builds new machinery instead of fixing the old.** The reason billionaires pay so little is not a missing wealth tax. It's that the existing income tax only applies when you sell, and the very rich don't sell. They borrow against their stock, and when they die, the gains are forgiven under stepped-up basis. In software, you fix the bug, not the symptom.
 
-I've [made this argument before](https://taxrefactor.substack.com/p/senator-warren-is-right-about-the), so I'll keep it short. The diagnosis is correct. The 25 richest Americans paid a [true tax rate of 3.4%](https://www.propublica.org/article/the-secret-irs-files-trove-of-never-before-seen-records-reveal-how-the-wealthiest-avoid-income-tax) on their wealth growth over five years. Sergey Brin and Larry Page draw salaries of a dollar a year. Their Alphabet stock is never taxed unless they sell it, and they don't have to sell it, because they can borrow against it. When they die, stepped-up basis erases the gain forever.
+**The money isn't tied to the problem.** The legislature decides how to spend it, health care in general rather than the specific coverage being cut. [Planned Parenthood and the California Medical Association](https://www.kpbs.org/news/living/2026/10/05/why-some-california-healthcare-groups-oppose-a-tax-that-would-send-90-of-its-money-to-healthcare) opposed it for exactly this reason.
 
-But Prop 40 is a patch bolted onto the side of a broken system, and it has all the bugs you'd expect:
+## The billionaire opposition has a point, but no alternative
 
-- **Valuation.** The California Franchise Tax Board would have to value private companies, partnership stakes, and offshore holding entities for 200 people with the best lawyers on the planet. It has no established way to do this.
-- **Retroactivity.** The January 1, 2026 residency date is what keeps it from being trivially dodged. It's also the most obvious court challenge.
-- **Single state.** Six billionaires have already left (Thiel, Brin, Page, Kalanick and two others). Nevada and Texas are a short flight away.
-- **Weird carve-outs.** Real estate is exempt (so it doesn't collide with Prop 13). And as Katie Porter, who opposes it, put it: someone with $800 million owes nothing. Someone with $1.01 billion owes about $50 million.
+Valuing private companies is genuinely hard, the retroactive residency date invites lawsuits, and nobody wants to drive founders out of the state. But the response has been to outspend and outmaneuver, not engage. Opponents have [raised more than $300 million](https://www.forbes.com/sites/maryroeloffs/2026/10/26/spending-against-californias-billionaire-tax-tops-1-million-per-day-and-its-working/), about ten times what the backers raised, and much of it backs [two countermeasures](https://calmatters.org/health/2026/09/california-wealth-tax-prop-40-41-42/) on the same ballot. Prop 41 voids any new tax written outside the state's spending cap, which Prop 40 is. Prop 42 bans new taxes on investments and other personal property, plus retroactive taxes, pitched as protecting seniors' retirement savings (Prop 40 only touches those if the senior is a billionaire). When measures conflict, the one with more votes wins, so Prop 40 can pass and still die. In a [late-October poll](https://sfstandard.com/2026/10/27/billionaire-tax-prop-40-ppic-poll-october/), Prop 40 had 46% and Prop 42 had 51%, and the pollster thinks many voters don't know 42 is a countermeasure.
 
-If I lived in California, I'd probably vote no. Plenty of Democrats agree with me: Governor Newsom, his likely successor Xavier Becerra, both U.S. senators (who declined to endorse), Katie Porter, and the California Teachers Association. Only 3 of California's 52 House members have endorsed it.
+Sergey Brin alone has given $138 million. That sounds like a lot until you do the math. If California decides he was still a resident on January 1 (he has cut ties but still owns homes here), 5% of his roughly $260 billion fortune is about $13 billion. $138 million is a 1% insurance premium. And if he's safely out, he's paying to make sure there's no second time.
 
-So I'm not here to tell you the billionaires are wrong about Prop 40. I'm here to tell you what they did instead of being right about something else.
+And nobody has come to the table with a different design. Steyer's invitation had no takers. The union did offer a deal in June: pull Prop 40 if Newsom signed a [one-time 2% tax](https://fox40.com/inside-california-politics/billionaire-tax-backers-open-to-negotiating-but-newsom-says-no/amp/) instead. Newsom said no. So the only compromise anyone put on the table was a smaller version of the same tax.
 
-## What they did instead
+## What a real compromise could look like
 
-Here's the scorecard, again from the *New Yorker*:
+Plenty of people who want the rich to pay more think Prop 40 is the wrong way to do it. In [the *New York Times*](https://www.nytimes.com/2026/10/30/opinion/billionaire-wealth-tax-california.html) this week, Yale economist Natasha Sarin, a former Treasury official, says billionaires "should absolutely be paying a lot more in taxes" but predicts Prop 40 will backfire: too easy to dodge, too hard to value, and too hard to pay without selling stock. Her fixes look a lot like mine. Give the estate tax real bite, and stop letting the wealthy borrow against their stock without ever seeing a tax bill. (She'd also raise the corporate tax.)
 
-| What they could have done | What they actually did |
-|---|---|
-| Take Steyer's meeting | "No interest" |
-| Negotiate with Regan before the June withdrawal deadline | A Signal chat (Brin, Andreessen, Moritz, Ripple's Chris Larsen) that floated **buying Regan's signature-gathering firm** |
-| Fund a better-designed alternative | **$102 million** from Brin alone to Building a Better California, plus millions from Schmidt, Doerr, and Moritz |
-| Put a counter-proposal on the ballot | Props 41 and 42: an audit measure and a "protect your retirement savings" measure, each carrying a poison pill to void Prop 40. One of Prop 40's authors called them "an anti-billionaire-tax burrito." |
-| Make the case on the merits | Ads built on a Hoover Institution study projecting that Prop 40 *loses* $25B. And when Ro Khanna backed the tax, tech money (Garry Tan, Ron Conway) backed a challenger against him. (Khanna won easily.) |
+Here's a sketch of a compromise, starting with an honest target. No plan replaces every federal dollar Washington cut, but restoring coverage for the Californians losing it is within reach. Medi-Cal spends about [$6,900 a year](https://www.kff.org/medicaid/state-indicator/medicaid-spending-per-full-benefit-enrollee/?state=ca) per expansion adult, the group the new work rules hit. Multiply by 1.4 to 2.1 million people and you get roughly $10 to $14 billion a year.
 
-Here's what makes this so maddening: **the deal was available.** Regan has sponsored 38 successful initiatives in ten years, and one of his critics' standard complaints is that he uses them as bargaining chips. *This year* he withdrew a measure capping hospital executive pay in exchange for a concession from the California Hospital Association. He took out full-page ads offering to cut Prop 40 from 5% to 2%. Newsom says he favors a *national* billionaire tax instead.
+Here's a package each side can sign without giving up its core position:
 
-The guy across the table is literally known for taking deals. The only compromise offers on record came from the union. The billionaires' counteroffer was a burrito.
+| Piece | What it does | Rough revenue (per year) |
+| --- | --- | --- |
+| Tax gains at death | Ends the step-up that forgives gains when you die | $3–5B |
+| Tax gains when you borrow against them | Closes "buy, borrow, die" | $1–3B |
+| Pro-rate gains by years of residency | CA taxes the share of a gain that built up while you lived here, at sale, borrowing, or death. Works both ways (see below) | Mostly protects the rows above from flight, plus some lumpy upside when founders leave before an IPO |
+| New 15.3% bracket on income over $10M | Adds 2 points to CA's 13.3% top rate, only on dollars above $10M. CA taxes capital gains as ordinary income, so this also hits gains newly taxed at death or on borrowing | $1.5–2B |
+| Cut payment errors in CalFresh and Medi-Cal | From October 2027, CA's ~11% CalFresh error rate triggers a ~$2B/yr state cost share; getting under 6% avoids it. Medi-Cal faces a similar penalty above 3% from October 2029 | Up to ~$2B avoided (doesn't fund coverage, prevents a new gap) |
+| Rainy Day Fund bridge | Savings, not debt: draws on the $15.1B reserve to cover the slow first years, then is repaid from the new revenue | $2–3B/yr for years 1–3 (~$6–9B total), repaid |
 
-## The billionaire who had a solution in his pocket
+That's roughly $5.5–10 billion a year once phased in: between half and all of the low-end target. It's smaller per year than Prop 40, but it never runs out. Over a decade, that's $55 to $100 billion (backers claim $100 billion for Prop 40; the LAO says "tens of billions"), with no valuation fights and no new agency. It's also a proof of concept for the realization rules in my federal [Lifetime Gains Framework](https://taxrefactor.substack.com/p/the-lifetime-gains-framework).
 
-Bill Ackman has been one of Prop 40's louder opponents, calling wealth taxes [expropriation](https://x.com/BillAckman/status/2005710812359622840).
+**Yeah, but can't they just move?** Fair question, since flight is one of my knocks on Prop 40. The answer is the residency row, and it's the piece I'd fight hardest for. California taxes the share of your gain that built up while you lived here, measured in years. Hold your startup shares for 10 years, live in California for 9 of them, move to Austin, and sell (or borrow against them, or die) in year 10: California taxes 90% of the gain. Move here for the last year and California taxes 10%. No exit tax, no valuation on the way out, and no reason to time the moving truck.
 
-Fair enough. But in August 2024, Ackman [proposed something genuinely good](https://x.com/BillAckman/status/1826361874654658880): if you borrow against stock in excess of your basis, that loan should be taxed as if you'd sold a like amount of stock. That's the core of closing buy-borrow-die. It's almost exactly the mechanism in Senator Gallego's bill, and in [Rule 3 of the Lifetime Gains Framework](https://taxrefactor.substack.com/p/the-lifetime-gains-framework).
+California already does this for stock options. Let me tell you about a guy. He got options and RSUs while working in California and moved to Hawaii in December 2013. Nine months later, the RSUs vested and he exercised the options. California sent him a bill for $674,452, and the state's Office of Tax Appeals [called his move "immaterial."](https://natlawreview.com/article/california-snags-former-resident-tax-due-stock-options) Pro-rating just extends that logic from the employee's options to the founder's shares, which are mostly pay for work done here anyway.
 
-So one of the most prominent anti-Prop 40 billionaires has *already written down a version of the answer*. And during the one political fight where it would have mattered most, it stayed in his pocket.
+Now the honest risk. Investment gains have always been taxed by whichever state you live in when you sell, so this would be litigated. The two-way design matters: the Supreme Court has [struck down](https://supreme.justia.com/cases/federal/us/575/542/) a state income tax that would double-tax people if every state copied it, and a symmetric rule is built to pass that test. Congress has also stepped in before. California and a few other states used to tax the pensions of retirees who moved away, until Congress [banned it in 1996](https://www.govinfo.gov/content/pkg/PLAW-104publ95/html/PLAW-104publ95.htm). Which is the best argument for the federal version: one national rule, set by Congress, that every state follows.
 
-## "Yeah, but..."
+The left gets a permanent tax on the gains that currently escape. The right gets no wealth tax, no forced stock sales, and a real cut to waste. The details surely need work from people who know more than I do. The point is that a deal like this exists.
 
-Let me give the billionaires their best case, because it's better than "they're greedy."
+*Revenue figures are my rough estimates, not official scores.*
 
-**It's a collective action problem.** There are ~200 of them. The first one who sits down with Steyer concedes, on behalf of all of them, that billionaires should pay more. Nobody wants to be that guy.
+## The lesson for 2028
 
-**They're winning.** Prediction markets say 30%. When you can kill a bill with $102 million (about 0.1% of the $100B it would raise), why negotiate?
+When Washington can't agree on how to tax the largest fortunes, the fight moves to the states. States are a hard place to have it. Wealth can move, ballot measures are written by a single sponsor, and one-time levies get pointed at problems that don't end.
 
-**There's no table at the state level.** The real fix (taxing gains at death) is federal. California can't legislate it alone.
+Prop 40 is the first of these, not the last. Ro Khanna and Bernie Sanders already have a national 5% billionaire tax bill. Every 2028 Democratic candidate will be asked where they stand, and Anthropic's IPO, [reportedly as soon as this month](https://www.iposcoop.com/?p=39348), is about to mint a fresh cohort of AI billionaires. Sarin's warning is the right one: if we spend our political capital on an approach that doesn't work, "we lose the opportunity to talk about the approaches that actually will."
 
-All true. And all short-sighted.
+The better answer was always federal and boring: tax gains at death, tax gains when people borrow against them, and set one national rule for which state gets to tax a gain (pro-rated by years of residency). None of that requires a constitutional amendment or a new wealth agency. All of it fixes machinery we already have.
 
-The counteroffer never had to be a California bill. It could have been a public commitment: *we oppose Prop 40, and we're putting $102 million behind ending stepped-up basis in Washington instead.* Newsom has already said he'd prefer a national approach. That's a press conference, not a constitutional amendment.
+Founders have good reason to prefer this: one clean federal rule is far easier to live with than fifty states trying their own Prop 40. Progressives have good reason too: a permanent fix outlasts a one-time levy that ends up in court. The time to shape it is now, before the federal version gets written in a hurry.
 
-And "we're winning" is how you lose. Prop 40 is the first billionaire wealth tax to reach voters anywhere in the world, and it's polling roughly even *in its first attempt*. Saez told the *New Yorker* that for a national tax, "five per cent a year is what I would call a small, reasonable package." Sanders and Khanna already have a bill for exactly that. Anthropic and OpenAI will go public before 2028, minting a new class of very visible billionaires right as the public turns on AI. A Democratic consultant working *against* Prop 40 predicts a "raise-your-hand moment" at the 2028 primary debates.
+## Sources
 
-David Sacks [said it best](https://x.com/DavidSacks/status/2004992516303839258), though he meant it as a warning: "It's not a one time, it's a first time."
-
-He's right. So let's do the math on the next time.
-
-## The math on the deal they should want
-
-Take a founder with $10 billion in stock and a basis of roughly zero (very typical for a founder).
-
-| Policy | What the founder pays | When |
-|---|---|---|
-| Current law | $0 income tax, ever. Estate tax is 40% on paper, but well-planned estates pay closer to 10–15%. | At death, maybe |
-| Prop 40 | ~$500M (5% of $10B) | Over 5 years, whether or not anything was sold |
-| Sanders-Khanna national wealth tax (5%/yr) | ~$500M **per year** | Every year, forever, on an appraised value |
-| Lifetime Gains Framework | ~$3.7B (first $2M exempt, $740K across the phase-in, 37% on the rest) | When they sell, gift, borrow against it, or die |
-
-I want to be honest about this: **the Lifetime Gains Framework is not a discount.** Over a lifetime, it collects about 7x more from this founder than Prop 40 does. If you're a billionaire reading this and hoping I'm on your side, I'm not.
-
-But look at what you get in return:
-
-- **No appraisals.** You pay on real transactions, at prices you agreed to. No state agency guessing what your Series F preferred is worth.
-- **No liquidity crunch.** You never have to sell stock to pay a tax on stock you didn't sell (the exact "destroy tech" scenario Garry Tan is worried about).
-- **No moving trucks.** It's federal. Nevada doesn't help you.
-- **No retroactivity.** Everyone's lifetime counter starts at $0 on enactment.
-- **No estate tax, no AMT, no NIIT.** Gone.
-
-And compare it to the next time: a 5% annual wealth tax takes about 7.4 years to cost you as much as the LGF would over your whole life, and it never stops. ($3.7B ÷ $500M/yr.) The LGF is the deal a rational billionaire should be *begging* for before 2028. Instead, they're spending nine figures to make sure nobody ever has to talk about it.
-
-## Not one solution
-
-Mark Cuban (not a Californian, but a fierce Prop 40 critic) gave the *New Yorker* the best quote in the piece:
-
-> "Our politicians have stopped trying to solve problems... Not one fucking solution is offered from either side. They just stick to their ideology and do their best to demonize someone."
-
-Mark, I agree with you! And to his credit, Cuban is one of the few rich guys who's actually [gotten in the arena](./dear-tech-bros.md) on capital gains policy.
-
-But read that quote again and picture the other side of the Prop 40 fight. A union president put a specific proposal on the ballot, then publicly offered to cut it by 60%. A billionaire asked his peers to sit down and design something better. On the other side: a Signal chat about buying a signature-gathering firm, $102 million in ads, and two poison-pill burritos.
-
-Only one side came to the table with nothing.
-
-The table is still there. Steyer is presumably still sitting at it. Every month it stays empty, the seat at the head gets taken by someone who thinks, in the words of a Patriotic Millionaires member quoted in the piece, that "the most important reason to tax the ultra-rich is to make them less rich."
-
-Pull up a chair, guys. It won't stay open forever.
-
----
-
-## Notes for Matt
-
-1. **Your Prop 40 vote stance.** I wrote "If I lived in California, I'd probably vote no." That follows from the Warren op-ed, but it's your call. The alternative ("I'd hold my nose and vote yes, because the alternative is nothing") is a real option and a more surprising piece. Pick one; readers will ask.
-2. **Prop 40 rate base.** The article says "5% wealth tax on billionaires." I've written "5% of net worth" (full value, not just the amount above $1B), which is how Porter's critique reads. Verify against the measure text before publishing. If it's above-$1B only, Porter's cliff example and the $50M figure change.
-3. **LGF $3.7B math.** 37% × ($10B − $6M) + $740K ≈ $3.698B. Uses the published 37% peg. At a 43–47% Pin rate it's ~$4.3–4.7B. The "7x Prop 40" and "7.4 years" figures move with it.
-4. **Sanders-Khanna bill.** The article says they "co-sponsored a bill" for a national 5% billionaire tax (Khanna: $400B/yr). I don't have the bill number. Add a link.
-5. **Ackman links** are from `research.md` (Aug 2024 proposal; Dec 2025 expropriation post re Prop 40). Confirm the Dec 2025 post is specifically about Prop 40.
-6. **Sacks quote** ("not a one time, it's a first time") is reused from `dear-tech-bros.md`. Fine as a callback, but confirm it was about the CA measure.
-7. **Possible conflict in a published essay:** `dear-tech-bros.md` describes California as "moving toward a 5% wealth tax on net worth over $50M" (2024 CNBC link). Prop 40's threshold is $1B. Not changing the published essay; flagging in case you want an erratum.
-8. **Jensen Huang** reportedly said he's "perfectly fine with" Prop 40 (Wikipedia, unverified). The *New Yorker* calls Steyer "the only known billionaire supporter." Left Huang out. If verified, he strengthens the "it was possible to engage" point.
-9. **Length:** ~1,750 words. The "What's on the ballot" table and the "Right villain" section could be cut further if you want this to land as a tight op-ed (Globe/WSJ). That also argues for pitching a ~900-word version before Nov 3.
+- [The New Yorker: The Battle to Pass a Billionaire Tax](https://www.newyorker.com/magazine/2026/10/12/the-battle-to-pass-a-billionaire-tax) (Nicholas Lemann, October 2026)
+- [LAO: Proposition 40 analysis](https://lao.ca.gov/BallotAnalysis/Proposition?number=40&year=2026)
+- [LAO: 2026-27 budget overview](https://lao.ca.gov/Publications/Report/5197)
+- [SF Standard: Inside the billionaires' Signal chat](https://sfstandard.com/2026/06/15/billionaire-tax-battle-signal-chat-california/) (June 15, 2026)
+- [KPBS: Why some health groups oppose Prop 40](https://www.kpbs.org/news/living/2026/10/05/why-some-california-healthcare-groups-oppose-a-tax-that-would-send-90-of-its-money-to-healthcare)
+- [LAO: The 2026-27 Budget: Medi-Cal Analysis](https://lao.ca.gov/Publications/Report/5146) (coverage-loss estimates)
+- [DHCS: H.R. 1 Medi-Cal impact update](https://ahea.assembly.ca.gov/system/files/2026-01/department-of-health-care-services-h.r.1-medi-cal-impact-update.pdf) (January 2026)
+- [KFF: Medicaid spending per full-benefit enrollee, California](https://www.kff.org/medicaid/state-indicator/medicaid-spending-per-full-benefit-enrollee/?state=ca) (2024)
+- [CalMatters: Props 40, 41 and 42](https://calmatters.org/health/2026/09/california-wealth-tax-prop-40-41-42/)
+- [Forbes: Spending against California's billionaire tax](https://www.forbes.com/sites/maryroeloffs/2026/10/26/spending-against-californias-billionaire-tax-tops-1-million-per-day-and-its-working/) (October 26, 2026)
+- [SF Standard: PPIC October poll](https://sfstandard.com/2026/10/27/billionaire-tax-prop-40-ppic-poll-october/)
+- [FOX40: Union offers 2% deal, Newsom says no](https://fox40.com/inside-california-politics/billionaire-tax-backers-open-to-negotiating-but-newsom-says-no/amp/) (June 2026)
+- [CPA Practice Advisor: Who designed Prop 40?](https://www.cpapracticeadvisor.com/?p=191829)
+- [New York Times: Natasha Sarin, "The Trouble With This Popular Progressive Idea"](https://www.nytimes.com/2026/10/30/opinion/billionaire-wealth-tax-california.html) (The Opinions, Oct 30, 2026)
+- [National Law Review: California taxes former resident's stock options (*Matter of Hall*, OTA 2024)](https://natlawreview.com/article/california-snags-former-resident-tax-due-stock-options)
+- [*Comptroller of Maryland v. Wynne*, 575 U.S. 542 (2015)](https://supreme.justia.com/cases/federal/us/575/542/)
+- [Public Law 104-95 (1996): bars states from taxing nonresidents' retirement income](https://www.govinfo.gov/content/pkg/PLAW-104publ95/html/PLAW-104publ95.htm)
+- [IPOScoop: Anthropic IPO may come in November (citing NYT)](https://www.iposcoop.com/?p=39348) (Sept 2026)
