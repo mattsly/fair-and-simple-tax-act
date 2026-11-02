@@ -56,7 +56,7 @@ Brookings / Hamilton Project
 - **Riedl follow-up** — ask her to poke holes in the Field Guide comparison table pre-publication.
 - **Podcast pitch** — hook: "Buy-borrow-die is a myth AND billionaires are undertaxed — both true; here's the resolution." Targets: *Capitalisn't*, *Plain English*.
 - **WaPo response** — LTE window closed (piece is 6/5); convert to pitched response op-ed / the Buy Save Die essay itself. Comment already posted 7/23.
-- **Prop 40 calendar play** — October promotion timed to the November California vote.
+- **Prop 40 calendar play** — DONE: `prop-40-canary.md` published 2026-11-01. Next: send to Natasha Sarin (closest aligned voice; NYT Opinion 10/30), Madoff, and Auchincloss. Add a one-line result update after the Nov 3 vote.
 
 - **Podcasts** — pitch tax/econ shows (e.g. *Plain English* w/ Derek Thompson, *Capitalisn't*, *Marginal Revolution*-adjacent). One booked podcast = one big week.
 - **Substack cross-promotion** — recommend / get recommended by adjacent policy writers to grow the list.

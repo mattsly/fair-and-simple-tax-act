@@ -392,7 +392,7 @@ Example (10‑year, 4%): avoiding $6T of cumulative borrowing implies roughly **
 
 ## 2026-11-01 — Sarin, NYT Opinion: "The Trouble With This Popular Progressive Idea"
 
-[Link](https://www.nytimes.com/2026/10/30/opinion/billionaire-wealth-tax-california.html) · Natasha Sarin, "The Opinions" video/podcast transcript, Oct 30, 2026. PDF: `research/Opinion | The Trouble With This Popular Progressive Idea - The New York Times.pdf`. Cited in `drafts/prop-40-essay.md`.
+[Link](https://www.nytimes.com/2026/10/30/opinion/billionaire-wealth-tax-california.html) · Natasha Sarin, "The Opinions" video/podcast transcript, Oct 30, 2026. PDF: `research/Opinion | The Trouble With This Popular Progressive Idea - The New York Times.pdf`. Cited in `prop-40-canary.md` (published 2026-11-01).
 
 - Position: billionaires "should absolutely be paying a lot more in taxes," but Prop 40 "will backfire."
 - Three problems: (1) flight: seven billionaires have left, "already a third of the entire revenue" Prop 40 could raise; Stanford researchers project a net revenue loss; retroactivity legally shaky; (2) valuation: formula relies on financial statements many private companies don't prepare, with exploitable discretion; (3) liquidity: paying 5% often means selling stakes, sometimes legally restricted.

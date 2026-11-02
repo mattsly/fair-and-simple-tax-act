@@ -75,13 +75,49 @@ Three consequences of this rule:
 
 ## Publishing workflow
 
-1. Draft lives in `drafts/`.
-2. When ready, move to repo root and add Jekyll frontmatter (`layout: plain`, `title`, `description`, `image`, `twitter`).
-   1. Build locally: `make serve` (renders at `http://localhost:4000/fair-and-simple-tax-act/`).
-3. Update `index.md` "What's Next" → link the new essay.
-4. Update `process/backlog.md` → move entry from "In Progress" to "Done."
-5. Commit, push to `main`. Pages deploys automatically.
-6. Copy markdown into Substack, hand-format the image, schedule the post.
+### 1. Promote the draft
+
+1. Drafts live in `drafts/`. When ready, move the file to the repo root. **The filename becomes the permanent URL** (`mattsly.com/fair-and-simple-tax-act/<name>.html`), so pick it before publishing.
+2. Delete any draft status block and add frontmatter:
+
+   ```yaml
+   ---
+   layout: plain
+   title: "Essay Title"
+   description: "One-line subtitle (also used as the Substack subtitle)"
+   image: /assets/<image>.png      # optional; pair with  twitter: / card: summary_large_image
+   substack_slug: essay-title      # the part after taxrefactor.substack.com/p/
+   substack_synced: YYYY-MM-DD     # date the Substack copy last matched Git
+   ---
+   ```
+
+   Then the body starts with `# Title`, `## Subtitle`, and `*By Matt Sly*` (the same pattern as `the-deduction-hack.md`).
+3. Preview locally: `make serve` (renders at `http://localhost:4000/fair-and-simple-tax-act/`).
+4. Bookkeeping in the same pass: `process/backlog.md` (move to Done), `process/decisions-log.md` (positions the essay puts on record), `process/open-questions.md` (anything it opens or closes), `internal/outreach/outreach-log.md` (who to send it to). Link it from `index.md` if the intro has a roadmap section at the time.
+5. Commit and push to `main`. GitHub Pages deploys automatically.
+
+### 2. Copy to Substack
+
+1. From the repo root, in Terminal:
+
+   ```bash
+   make substack ESSAY=<name>.md
+   ```
+
+   This runs `internal/scripts/substack_export.py`, which strips the frontmatter and rewrites relative links (`./foo.md` to that essay's Substack post, `./assets/...` and `#anchors` to mattsly.com). It writes `internal/substack-exports/<name>.substack.md` and prints every link it rewrote. No setup needed beyond `python3`.
+2. Open that `.substack.md` file, select all, copy, and paste it into [md-to-substack](https://md-to-substack.netlify.app). Copy the converted output from there.
+3. In Substack, start a new post. Type the title and subtitle into Substack's own fields, paste into the body, then **delete the pasted H1, subtitle, and byline** (Substack shows its own). Add images by hand.
+   - **Tables don't survive.** Substack has no table element. Use bullets in the essay, or paste an image of the table.
+4. Publish (or schedule). Check that the post URL's slug matches `substack_slug`; fix the frontmatter if Substack chose something else.
+5. Set `substack_synced` to today's date and commit.
+
+Alternative (skips md-to-substack): `source .venv/bin/activate && make substack-copy ESSAY=<name>.md` renders rich text straight to the macOS clipboard, converts tables to monospace blocks, and writes an HTML preview to `internal/substack-exports/<name>.substack.html`. Pasting raw HTML into Substack does not work.
+
+### 3. Keep Substack in sync
+
+- `make substack-status` lists every essay whose Git version changed after its last Substack sync. After re-pasting an essay, bump its `substack_synced` date.
+- Essays without frontmatter (`dear-tech-bros.md`, `gemstone-essay.md`, `trump-accounts-essay.md`, `warren-wealth-tax-oped-v7.md`) keep their slug and sync date in `FALLBACK_META` near the top of `internal/scripts/substack_export.py`. Bump the date there instead.
+- Going the other way (Substack to Git), paste the Substack text verbatim. Don't fetch the live page with a web tool; cached renders are often stale.
 
 ## Contributing
 

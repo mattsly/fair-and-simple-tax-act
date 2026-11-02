@@ -13,6 +13,7 @@ Essays at the repo root, served from mattsly.com and re-posted to [taxrefactor.s
 - **gemstone-essay.md** — "If you designed it from scratch" framing piece.
 - **dear-tech-bros.md** — Direct address to Silicon Valley on QSBS, carried interest, and the framework's actual impact on founders.
 - **the-deduction-hack.md** — "Retire the Personal Tax Deduction." Personal W-4 hook → complexity-is-the-point thesis → deduction architecture as one major case → two fixes (0% bracket + credits) → easy button close.
+- **prop-40-canary.md** — "Prop 40 Is the Canary" (published 2026-11-01, two days before the vote). Prop 40 is the wrong tool, the billionaire opposition offered no alternative, and a California-only compromise exists: tax gains at death and on borrowing, pro-rate gains by years of residency, a 15.3% bracket above $10M. Sets up the federal sourcing-rule argument for 2028.
 - **trump-accounts-essay.md** — "Trump Accounts: Great Idea, Bad Product." Case study in legislative product malpractice; sets up the USA argument by walking through why a new account type was the wrong answer to a real problem.
 
 ## In progress
@@ -47,7 +48,7 @@ Files exist in `drafts/`, content is sketched but not finished.
 
 **3. Field Guide to Taxing Billionaires (Sep/Oct).** The comparison piece (promoted from "Deeper dives" below): LGF vs. ROBINHOOD (Gallego + Goldman versions) vs. Wyden mark-to-market vs. Warren wealth tax vs. Batchelder inheritance tax — scored on revenue, complexity, liquidity, constitutional risk, admin burden. Pre-publication hole-poking ask to Riedl. ROBINHOOD analysis done in `research.md`.
 
-**4. Prop 40 piece (October, calendar-locked).** "Right villain, wrong weapon" timed to California's November billionaire-tax vote — guaranteed national news cycle. Warren op-ed argument transfers directly.
+**4. Prop 40 piece. SHIPPED 2026-11-01 as `prop-40-canary.md`.** "Right villain, wrong weapon" timed to California's November billionaire-tax vote — guaranteed national news cycle. Warren op-ed argument transfers directly.
 
 **5. Madoff "The Second Estate" review (October swing).** Low-lift; rides the Ezra Klein moment; warmest re-engagement with the key contact before The Charity Exit.
 
