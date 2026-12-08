@@ -58,6 +58,8 @@ Files exist in `drafts/`, content is sketched but not finished.
 
 **8. The Billionaire and the Senator Agree (conditional).** Short Ackman/Gallego convergence piece — Ackman's Aug 2024 borrow-above-basis proposal vs. S.4662. Trigger: a news moment (e.g., Ackman on Prop 40). Note his version is borrow-above-basis, not gain-equal-to-loan.
 
+**9. Inheritance as Income (direction decided 2026-12-07; rank TBD).** Promoted from the roadmap entry below. The dynasty layer on top of LGF: heirs pay ordinary income tax on lifetime inherited receipts above ~$10M; estate tax still repealed. Blocker before drafting: the trust/generation-skipping design (`open-questions.md`). Natural Madoff collaboration piece.
+
 ### Roadmap (parked unless capital-stack)
 
 ### Fiscal Infrastructure First
@@ -76,6 +78,7 @@ Files exist in `drafts/`, content is sketched but not finished.
 **Thesis:** What metrics is the tax code actually optimizing for, and what *should* it be optimizing for? Inequality data (Realtime Inequality, WID) is contested precisely because we haven't agreed on which numbers matter — wealth share, mobility, middle-class growth rate, generational outcomes. A simple-enough tax code paired with clear scoring metrics could create a self-correcting system: define the optimization function, measure against it, adjust. Connects to the "tax code as algorithm" framing and the AI-era dexterity argument from the intro essay.
 
 ### Inheritance as income (the Madoff/Batchelder layer)
+**Promoted to the active slate (#9) on 2026-12-07; direction decided, see `decisions-log.md`.** Original notes below.
 **Thesis:** LGF taxes the decedent's *gains* at death but is silent on the *transfer*: $50M of post-tax cash passes to an heir at 0%, forever, while wages are taxed at 37%. "Form of income shouldn't determine rate" demands closing the income-tax exemption on the largest untaxed income category. Proposal sketch: heirs include inherited receipts above a high lifetime threshold (~$10M stake in the ground) in ordinary income. NOT an estate tax revival — it taxes living recipients, not estates, so the estate-repeal positioning survives (but the "death-as-realization makes the estate tax redundant" line in the published LGF essay needs careful handling: redundant for appreciation, silent on transfer). Academic anchor: Batchelder's Hamilton Project proposal (repeal estate/gift taxes; tax inheritances above a lifetime exemption as income + payroll; TPC scored $340B/decade at a $2.5M exemption, $1.4T at $500K — a $10M threshold lands well below, order of $10-20B/yr). Relationship anchor: Ray Madoff (already engaged; her inheritance/philanthropy work makes this the natural collaboration essay). Interacts with the USA death design: the taxable "flush" above the heir's room capacity is a day-one observable receipt, trivially includable. Motivated by Tenets 2 (revenue) + 3 (perpetual dynasties). Raised July 2026.
 
 ### Estate tax sunset

@@ -52,6 +52,30 @@ Spousal rollover defers tax to the survivor. If the survivor is not a U.S. citiz
 ### State sourcing: should LGF include a national rule pro-rating gains by years of state residency? (added 2026-11-01)
 The published Prop 40 essay (`prop-40-canary.md`) pro-rates gains by residency at the state level: California taxes the share of a gain that accrued during California years, at any realization event (sale, borrowing, gift, death), in both directions. Its 2028 section calls for "one national rule for which state gets to tax a gain." `technical_spec.md` currently says the framework is federal and leaves state capital gains taxes unaffected (Section 0, item 5). Open: should LGF propose a federal sourcing rule (precedent: Congress set one for retirement income in 4 U.S.C. §114, 1996) or stay silent on states? Sub-questions: time-weighted vs. value-at-departure apportionment (time-weighting avoids valuation but misattributes lumpy late gains); holding-period records for pre-enactment assets; credits for tax paid to other states (*Wynne* internal-consistency test).
 
+## Inheritance as Income (direction decided 2026-12-07; design open)
+
+Direction is decided (see `decisions-log.md`, 2026-12-07). These design calls are not.
+
+Terminology (decided 2026-12-08): the receipts ledger is the **Lifetime Inheritance Ledger**, parallel to and separate from the LGF gains ledger. See `decisions-log.md`.
+
+### Exclusion level and unit
+~$10M lifetime per recipient was the original stake. **Matt's lean (2026-12-08): $5M per recipient, indexed**, with the $19K per-donor annual exclusion repealed and replaced by a ~$20K/yr per-recipient de minimis from all sources (doesn't multiply), carve-outs for support of minors and direct tuition/medical payments, and an Ireland-style filing trigger at 80% of the exclusion. Not yet logged as decided. Open: $5M vs. $10M vs. $15M (lower reaches upper-middle wealth and strains Tenet 3); indexing (presumably in parallel with LGF); per-recipient (Batchelder) vs. per-donor-recipient pair. TPC scored Batchelder at $340B/decade at $2.5M; a $10M threshold is order of $10-20B/yr. Needs our own estimate.
+
+### Rate: ordinary income only, or ordinary + payroll?
+Batchelder adds payroll tax. Payroll ties to benefits, so including it is conceptually muddy. Lean (Claude's, not decided): ordinary income only.
+
+### Do lifetime gifts count against the same ledger? (lean: yes, the Lifetime Inheritance Ledger; not the LGF ledger)
+They have to, or the tax is avoided by giving early. Interacts with the open "gift tax as a separate tax type" question above: this may answer it (gifts above the $19K annual exclusion count as receipts to the recipient; the gift tax goes away).
+
+### Trusts and generation-skipping
+The make-or-break question. Options: tax at distribution to the beneficiary (simple, but trusts can warehouse indefinitely); tax at funding with deemed beneficiaries; an entity-level charge on undistributed trust assets every N years (UK-style 10-year charge). If none is workable, fallback is a slim estate tax with an LGF credit (option B in the decision). **Leading candidate (added 2026-12-07):** an annual withholding on large trust assets, creditable against the beneficiaries' eventual inheritance tax. Same mechanism as the Murray/Wyden Fair Trusts for Fiscal Responsibility Act (Apr 2026: 1% on $50-100M rising to 3% above $1B, refundable against estate tax) and Galle/Gamage/Lord, "Taxing Dynasties" (2026), which argues Batchelder-style reforms are insufficient without it. See `research.md`.
+
+### Spouses, charities, and illiquid receipts
+Spouse receipts presumably excluded (mirrors LGF spousal rollover). Charitable bequests excluded (no individual recipient). Illiquid inherited assets (private stock, a family business) create a cash-tax-on-non-cash-receipt problem: installment payments, as in LGF's illiquid-asset rule?
+
+### Interaction with LGF at death and the USA
+Order of operations: LGF tax on the decedent's final return first, heir taxed on the net amount received. Inherited USA balances (Roth-style 10-year drain): count at receipt or at drain?
+
 ## Revenue & Modeling
 
 ### Revenue range inconsistency ($75-230B in flagship vs. $85-200B in companion docs)
@@ -64,6 +88,12 @@ We've modeled components largely in isolation. When you stack income tax rate ta
 
 ### Room accrual start: birth or age 18?
 Room banking is decided (see decisions-log, July 2026); the accrual start date is not. From birth is consistent with the $1K seed and gifts-to-kids fundability, but lets well-off parents shelter $540K per child by 18 (partially blunted by the fact that capacity is equal for all kids and unused room banks for the poor kid's later use). Age 18 is Canada's rule and kills the optics problem, but then kid-directed gifts (Dell, Shotwell) need their own room source — a carve-out, which is its own smell. Related: new citizens/residents should accrue from arrival, not birth; define "arrival" (residency? citizenship? visa class?).
+
+### Trump Account routing: where does it land, and is routed philanthropy charitable? (added 2026-12-08, parked)
+Matt's position (consistent with the published Trump Accounts essay): the genuinely novel feature is efficient donor-to-child routing (Dell: $250 x ~25M kids by ZIP; Shotwell). Name and account design are broken and redundant with 529/Roth/brokerage; scrap everything but routing. **Open:** (1) *Where routing lands.* LGF and the Lifetime Inheritance Ledger are tax rules, not accounts; routing needs a destination, which in our plan is the USA (parked). Options: say publicly that routing waits for the USA (lean), or a standalone routing layer that deposits into whatever account the child has (fallback if Trump Accounts get real donor traction). (2) *Charitable or personal gift?* Candidate line: donor selects a class of children by rule (ZIP, income) = charitable (donor gets the charitable credit); donor selects named individuals = personal gift (receipt to the child, no credit). Child side is moot at small amounts (under the ~$20K per-recipient de minimis). Parent funding needs no account-specific rule: it is a receipt to the child under the de minimis and $5M ledger.
+
+### Naming the receipts ledger: "Lifetime Inheritance Ledger" vs. "LIF" (added 2026-12-08)
+Logged name is Lifetime Inheritance Ledger (acronym LIL, awkward). Matt has used "LIF." Pick one and apply across decisions-log, open-questions, research.
 
 ## Social Security Interaction (for the FICA/SS essay)
 
