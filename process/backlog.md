@@ -14,6 +14,7 @@ Essays at the repo root, served from mattsly.com and re-posted to [taxrefactor.s
 - **dear-tech-bros.md** — Direct address to Silicon Valley on QSBS, carried interest, and the framework's actual impact on founders.
 - **the-deduction-hack.md** — "Retire the Personal Tax Deduction." Personal W-4 hook → complexity-is-the-point thesis → deduction architecture as one major case → two fixes (0% bracket + credits) → easy button close.
 - **prop-40-canary.md** — "Prop 40 Is the Canary" (published 2026-11-01, two days before the vote). Prop 40 is the wrong tool, the billionaire opposition offered no alternative, and a California-only compromise exists: tax gains at death and on borrowing, pro-rate gains by years of residency, a 15.3% bracket above $10M. Sets up the federal sourcing-rule argument for 2028.
+- **simplify-first.md** — "Simplify First" (Tenet #1 essay). Config file vs. codebase; complexity has a constituency (Intuit, 2006 Norquist coalition letter); automation only hides complexity; past essays as proof of the pattern. Hero: `assets/simplify-first.png`.
 - **trump-accounts-essay.md** — "Trump Accounts: Great Idea, Bad Product." Case study in legislative product malpractice; sets up the USA argument by walking through why a new account type was the wrong answer to a real problem.
 
 ## In progress

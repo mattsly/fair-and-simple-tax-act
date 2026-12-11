@@ -1,25 +1,20 @@
 ---
+layout: plain
 title: "Simplify First"
 description: "Argue about the config file, not the codebase. Simplicity is the tenet that makes every other tax debate possible."
-status: draft v2
+image: /assets/simplify-first.png
+twitter:
+  card: summary_large_image
+substack_slug: simplify-first
 ---
-
-<!--
-REVIEW NOTES (delete before publishing)
-- 2006 letter is paraphrased ("keeps you aware of government"); confirm against the PDF.
-- Internal links point to mattsly.com; swap to Substack URLs if posting there.
-- Optional: link "investment gains" to the LGF essay.
-- Optional: closing line pegged to Schumer's 2026-12-07 "new tax code" pledge.
-- Index.md: add one line saying tenets are listed in priority order. Published-essay edit; needs Matt's go-ahead.
--->
 
 # Simplify First
 
-### Argue about the config file, not the codebase
+## Argue about the config file, not the codebase
 
 *By Matt Sly*
 
-[The Tax Refactor](https://taxrefactor.substack.com/p/introducing-the-tax-refactor) rests on four tenets: simplicity, fiscal durability, fueling the climb to the middle class, and rewarding innovation. We're supposed to love our ~~children~~ tenets equally. I'll confess I don't. Simplicity is my favorite.
+[The Tax Refactor](./index.md) rests on four tenets: simplicity, fiscal durability, fueling the climb to the middle class, and rewarding innovation. We're supposed to love our ~~children~~ tenets equally. I'll confess I don't. Simplicity is my favorite.
 
 Here's why: it's the one that makes the other three possible. A code has to be simple enough for Congress to understand before it can be durable. Help for families climbing into the middle class only works if they can find it and claim it. And innovators shouldn't need a lawyer to figure out what the incentives are. Simplicity is the "meta" tenet in this project: there are four tenets, not forty.\*
 
@@ -55,9 +50,9 @@ Simplicity, unfortunately, has no lobby.
 
 There's a pattern to what I've written about with this project.
 
-- [Senator Warren's wealth tax](https://www.mattsly.com/fair-and-simple-tax-act/warren-wealth-tax-oped-v7.html): right problem, but it needs annual appraisals of every asset a billionaire owns.
-- [Trump Accounts](https://www.mattsly.com/fair-and-simple-tax-act/trump-accounts-essay.html): great idea, but we didn't need a sixteenth tax-advantaged account.
-- [The personal deduction](https://www.mattsly.com/fair-and-simple-tax-act/the-deduction-hack.html): it gives the rich a bigger subsidy than a teacher gets for the same gift.
+- [Senator Warren's wealth tax](./warren-wealth-tax-oped-v7.md): right problem, but it needs annual appraisals of every asset a billionaire owns.
+- [Trump Accounts](./trump-accounts-essay.md): great idea, but we didn't need a sixteenth tax-advantaged account.
+- [The personal deduction](./the-deduction-hack.md): it gives the rich a bigger subsidy than a teacher gets for the same gift.
 
 I usually agree with the *goals*. I object to the *complexity*.
 

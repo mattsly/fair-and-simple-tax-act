@@ -94,7 +94,7 @@ Three consequences of this rule:
    Then the body starts with `# Title`, `## Subtitle`, and `*By Matt Sly*` (the same pattern as `the-deduction-hack.md`).
 3. Preview locally: `make serve` (renders at `http://localhost:4000/fair-and-simple-tax-act/`).
 4. Bookkeeping in the same pass: `process/backlog.md` (move to Done), `process/decisions-log.md` (positions the essay puts on record), `process/open-questions.md` (anything it opens or closes), `internal/outreach/outreach-log.md` (who to send it to). Link it from `index.md` if the intro has a roadmap section at the time.
-5. Commit and push to `main`. GitHub Pages deploys automatically.
+5. Commit and push to `master`. GitHub Pages deploys automatically.
 
 ### 2. Copy to Substack
 

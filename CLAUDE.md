@@ -32,6 +32,7 @@ The project is open source / learning in public, not a publication. Readership i
 - Anything linked from a published essay must itself be published.
 - Don't move root essays into subfolders without Jekyll permalinks.
 - `process/research.md` is WIP: update it freely without asking.
+- Work directly on `master` (Matt is the only contributor; no feature branches). Pushes to `master` auto-deploy to mattsly.com via GitHub Pages, so root-level (published) files go live on push. `drafts/`, `process/`, and `internal/` are excluded from the build.
 - Ask before editing published essays, unless Matt has said to go ahead in the session.
 - Link every hard reference (stat, quote, study, law, letter) to an authoritative source a reader can actually open. See `process/style-guide.md`, Fact Integrity Rules.
 
