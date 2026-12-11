@@ -95,6 +95,9 @@ Matt's position (consistent with the published Trump Accounts essay): the genuin
 ### Naming the receipts ledger: "Lifetime Inheritance Ledger" vs. "LIF" (added 2026-12-08)
 Logged name is Lifetime Inheritance Ledger (acronym LIL, awkward). Matt has used "LIF." Pick one and apply across decisions-log, open-questions, research.
 
+### Self-adjusting tax settings (added 2026-12-08, parked for "How Are We Keeping Score?")
+Matt's idea: with a small set of named settings, some could adjust automatically against a rubric of outcome targets (deficit, GDP, median income, unemployment, birthrate). Precedent: bracket inflation indexing (1985), Social Security COLAs, the Fed's dual mandate (Congress sets goals, delegate turns the dial), Sweden's pension balancing mechanism, automatic stabilizers. Problems: multiple targets conflict (weights are the politics); weak causal link from tax settings to some targets (birthrate: drop it); a deficit target is procyclical unless cyclically adjusted; nondelegation risk (FCC v. Consumers' Research, 2025, upheld a tax-like delegation; verify); "robots set my taxes" attack. Lean (Claude's): start narrow, one target and one setting, e.g., a cyclically adjusted deficit target moving the top rate within a Congress-set band (+/-2 pts) with congressional override. One-sentence teaser only in the simplicity post.
+
 ## Social Security Interaction (for the FICA/SS essay)
 
 ### USA withdrawals are invisible to SS benefit taxation

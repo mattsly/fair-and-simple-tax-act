@@ -33,6 +33,7 @@ The project is open source / learning in public, not a publication. Readership i
 - Don't move root essays into subfolders without Jekyll permalinks.
 - `process/research.md` is WIP: update it freely without asking.
 - Ask before editing published essays, unless Matt has said to go ahead in the session.
+- Link every hard reference (stat, quote, study, law, letter) to an authoritative source a reader can actually open. See `process/style-guide.md`, Fact Integrity Rules.
 
 ## Philosophical foundation
 
@@ -43,6 +44,7 @@ Rawlsian, modified. The veil of ignorance applies most strongly to circumstances
 - Be brief and direct. Use tables and numbers. Separate facts from interpretation.
 - Challenge his assumptions and play devil's advocate. Say when he's wrong.
 - Give a clear recommendation, and say what would change it.
+- Before digging into a design or policy question, check the repo first (`decisions-log.md`, `open-questions.md`, `research.md`, `technical_spec.md`, published essays). We may have covered it.
 - "SoT" means source of truth.
 
 ## Names (three surfaces, not yet aligned)

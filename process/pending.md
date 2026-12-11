@@ -276,3 +276,7 @@ First attempt used a WebFetch of the live URL which returned a **stale cached re
 Git-only content preserved (absent from Substack, do NOT let a future sync delete): Batchelder scope note, full revenue tables, relative Jekyll links, the framework PNG, `substack_slug`/`substack_synced` frontmatter.
 
 **Frontmatter `substack_synced` left at 2026-07-20** — the two are still not identical (typo fixes + Git-only content), so it is not a clean sync date.
+
+## Candidate essay: "Dear Democrats" (simplicity as a cause for the left) (2026-12-10 — proposed backlog entry)
+
+Raised while drafting `drafts/simplicity-tenet-one.md` (which now carries a one-line version). Thesis: the left has mostly ceded simplicity to the right, while building social policy through the tax code (credits, the "submerged state"). That hides its best programs from beneficiaries (Mettler: ~60% of mortgage-deduction claimers say they never used a government program) and buries the biggest breaks for the rich. Companion to `dear-tech-bros.md`. Devil's advocate to address: the left *has* championed simple filing (Direct File, Warren's return-free bill), just not a simple code; and tax credits are often the only social policy that can pass. Hook: Schumer's 2026-12-07 "new tax code" pledge.

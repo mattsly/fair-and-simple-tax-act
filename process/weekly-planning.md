@@ -74,6 +74,21 @@ hooks. Flag 1-3 items relevant to the project, each with a suggested angle
 can act on fast (an existing essay to link, a quick letter or thread). If
 nothing relevant surfaced this week, say so and move on — do not force it.
 
+**Standing watch list (added 2026-12-08).** Check these every week, in addition
+to the general scan. Report only changes.
+
+- **Democratic tax-code rewrite.** Schumer pledged on 2026-12-07 to "write a new
+  tax code" over two years through Senate Finance (see `process/research.md`).
+  Track: hearings, staff white papers, requests for comment, any named lead.
+  Flag whether "simplicity" shows up, not just "loopholes."
+- **120th Congress assignments.** Who sits on Senate Finance and House Ways &
+  Means (Neal expected chair). Flag any outreach contact who lands on either,
+  especially Auchincloss.
+- **Step-up / death-as-realization bills.** Van Hollen STEP Act, ROBINHOOD
+  (S.4662, needs a new House sponsor), anything LGF-shaped.
+- **Return-free / Direct File.** Any revival proposal; it's the live hook for
+  the Simplicity essay.
+
 **Proactive suggestions:** You also have standing freedom to suggest new content
 ideas or marketing strategies Matt hasn't considered — things not yet captured
 anywhere in the project repo. Use judgment: one good novel suggestion beats a

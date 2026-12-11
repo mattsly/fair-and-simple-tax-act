@@ -617,3 +617,23 @@ No country does both steps. The design is Canada (step 1) + Ireland (step 2) + a
 **Intellectual lineage.** Henry Simons (*Personal Income Taxation*, 1938): gifts and bequests are income to the recipient, with no deduction for the donor. Canada's Carter Commission (1966, "a buck is a buck") recommended including gifts and inheritances in income; Canada declined and instead adopted deemed disposition at death in 1972. The Tax Refactor design is, in effect, both halves of the Carter/Canada story: Carter's recommendation (step 2) plus what Canada actually enacted (step 1). Verify Carter details against the report before citing.
 
 **FAQ anchor ("no country does this").** (1) Each step closes a different hole: step 1 alone lets already-taxed fortunes pass untaxed; step 2 alone keeps step-up. (2) Combined rate is within the range peers charge. (3) Ireland already runs both steps on lifetime gifts, with a credit.
+
+### Schumer: "We will write a new tax code" (added 2026-12-08)
+- [Bloomberg Government, Chris Cioffi, 2026-12-07](https://news.bgov.com/bloomberg-government-news/schumer-vows-tax-rewrite-as-democrats-look-ahead-to-white-house) (paywalled; only the lede was readable). Senate floor, Mon Dec 7: "We will write a new tax code." Current one "riddled with special interest loopholes." Plan: spend "the next two years" on it with Senate Dems incl. Finance; aimed at full Democratic control in 2029.
+- No specifics visible (rates, cap gains, step-up, estate, simplification). Need the Congressional Record text for 2026-12-07 or the democrats.senate.gov release.
+- Read: a 2-year drafting window run through Senate Finance (Wyden expected chair) is the opening for LGF. Risk: "loopholes" framing means base-broadening and taxing billionaires, not simplicity; and a 2029 messaging document isn't a bill. Van Hollen (STEP Act, closest to LGF Rule 3) challenged Schumer for leader in Nov; check outcome.
+
+## 2026-12-09 — Madoff (Bulwark podcast): drop borrowing-as-realization if death realizes
+
+**Her claim (per Matt's summary of the episode; show page has no transcript):** with death as realization, a borrowing rule isn't worth its complexity. Rubric collapses to "tax when ownership changes."
+
+**Where it fits:** same conclusion as the 2026-11-08 entry ("with death realization, the borrowing rule is a secondary leg"). Her rubric also matches the spec's existing trust principle ("if a transfer changes the tax owner of an asset, it is a realization event").
+
+**Correction to the 11-08 note:** "loan interest roughly offsets the time-value gain" is wrong. Interest is the cost of leverage, not an offset to the tax benefit. The tax benefit is an interest-free loan of the deferred tax from Treasury. Zero-basis stock, 23.8%, 7% return, growth taxed at death: deferral cuts PV of tax on consumed gains by 37% (10 yr), 56% (20 yr), 66% (30 yr).
+
+**Dependencies if borrowing is dropped:**
+- `technical_spec.md` §368 reorg carve says it is safe "only because" the borrowing trigger fires. With death realization it is still safe (deferral only), but the text needs rewriting.
+- Published revenue table: "Buy-borrow-die closure $25-50B" looks high vs. Yale BL ~$10B/yr for universal deemed realization in a step-up world. With death realization in place, the borrowing leg's incremental take is mostly timing.
+- Open questions on measurement rule and primary residences (2026-07-23) go away.
+
+**Claude recommendation (not decided):** adopt "change of tax owner" as the headline rubric. Keep borrowing as an optional backstop (debt-in-excess-of-basis, high threshold), framed as insurance on the death leg, which is the politically fragile one (1976, 2021).

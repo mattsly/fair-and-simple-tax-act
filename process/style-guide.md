@@ -172,6 +172,7 @@ When making mechanical changes (parameter updates, recalculations, find-and-repl
 
 ## Fact Integrity Rules
 
+- Link every hard reference (stat, quote, study, law, letter) to an authoritative source a general reader can open. Order of preference: (1) the primary source if it's free and readable (official data, the bill text, the letter itself); (2) the author's own freely available version (working paper, author summary, institution press release); (3) a reputable outlet reporting it (ProPublica, NPR, Tax Foundation, TPC). Not blogs, aggregators, or quote sites. If the best available link is paywalled or secondary, note the canonical source in the draft's review notes.
 - Do not invent numbers, citations, or sources. If a number is required and is not in the source material, flag it for human verification rather than inventing a plausible value.
 - Preserve all existing citations and links exactly. Do not "modernize" or "improve" URLs.
 - When updating a number, check whether it appears elsewhere in the document. Inconsistent numbers are worse than missed updates.
