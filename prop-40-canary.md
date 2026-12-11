@@ -2,6 +2,9 @@
 layout: plain
 title: "Prop 40 Is the Canary"
 description: "The debate around California's proposed billionaire tax is just the beginning. Here are some ideas for a more reasonable approach as we gear up for 2028."
+image: /assets/prop-40-canary.png
+twitter:
+  card: summary_large_image
 substack_slug: prop-40-is-the-canary
 substack_synced: 2026-11-01
 ---

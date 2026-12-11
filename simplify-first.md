@@ -6,6 +6,7 @@ image: /assets/simplify-first.png
 twitter:
   card: summary_large_image
 substack_slug: simplify-first
+substack_synced: 2026-12-11
 ---
 
 # Simplify First
